@@ -4,8 +4,10 @@ Enciclopedia y repertorio documental independiente. Versión inicial conservada 
 
 ## Estado real
 
-- **199 monografías en GitHub a 17-12-2026.** Última entrega externa autorizada — Angamos, 1879. La captura del Huáscar (CHG-A-0206). Última publicación manual — Resaca de la Palma, 1846. La lucha por el cruce del camino de Matamoros (CHG-A-0198).
-- **Volumen I — edición de investigación histórico-documental en blanco y negro:** 92 estudios completos (88 acciones militares y 4 historia de la guerra), excluidas del libro las 8 biografías de personajes. Selección histórica congelada en `ediciones/volumen-I/seleccion-volumen-I.json`, sin incorporar automáticamente publicaciones posteriores. PDF, EPUB, índices y manifiesto en `ediciones/volumen-I/`, con criterios de edición en `ediciones/volumen-I/criterios-edicion-academica.md`. No se declara arbitraje científico externo; el volumen conserva el corte editorial histórico de 100 fichas, mientras el archivo vivo contiene 199.
+- Última incorporación de protagonistas: Bernardo de Gálvez (CHG-P-0009), publicación extraordinaria del 17-12-2026.
+
+- **200 monografías en GitHub a 17-12-2026.** Última entrega externa autorizada — Angamos, 1879. La captura del Huáscar (CHG-A-0206). Última publicación manual — Resaca de la Palma, 1846. La lucha por el cruce del camino de Matamoros (CHG-A-0198).
+- **Volumen I — edición de investigación histórico-documental en blanco y negro:** 92 estudios completos (88 acciones militares y 4 historia de la guerra), excluidas del libro las 8 biografías de personajes. Selección histórica congelada en `ediciones/volumen-I/seleccion-volumen-I.json`, sin incorporar automáticamente publicaciones posteriores. PDF, EPUB, índices y manifiesto en `ediciones/volumen-I/`, con criterios de edición en `ediciones/volumen-I/criterios-edicion-academica.md`. No se declara arbitraje científico externo; el volumen conserva el corte editorial histórico de 100 fichas, mientras el archivo vivo contiene 200.
 - **Cola editorial** sin fichas pendientes identificadas. Revisar la cola, el inventario y el registro antes de publicar.
 - **Programador interno de GitHub en pausa.** Sin cron en `.github/workflows/publicar.yml`. Se mantienen `paused: true`, la generación interna desactivada y el flujo manual independiente.
 - **Publicación horaria externa autorizada.** Único programador activo de BATALLAS. Un turno UTC por entrega, con investigación, contraste, revisión documental y SHA-256. Se comprueban por separado las pruebas, la compilación y el acceso público.
