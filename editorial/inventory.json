@@ -1314,5 +1314,12 @@
     "topic_key": "batalla-calatanazor-1002",
     "title": "Calatañazor, 1002. Las tiendas vacías y la última campaña de Almanzor",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0196",
+    "slug": "palo-alto-1846-carros-y-canones",
+    "topic_key": "batalla-palo-alto-1846",
+    "title": "Palo Alto, 1846. La media milla que avanzaron los carros",
+    "category": "Acciones militares"
   }
 ]

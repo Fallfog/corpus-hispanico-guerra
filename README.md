@@ -4,11 +4,11 @@ Enciclopedia y repertorio documental independiente. Versión inicial conservada 
 
 ## Estado real
 
-- **188 monografías en el archivo publicado de GitHub a 17-12-2026.** Última publicación manual: Calatañazor (1002), CHG-A-0195. Entrada anterior: Alba de Tormes (1809), CHG-A-0194.
-- **Volumen I — edición de investigación histórico-documental en blanco y negro:** 92 estudios completos (88 acciones militares y 4 historia de la guerra), excluidas del libro las 8 biografías de personajes. Selección histórica congelada en `ediciones/volumen-I/seleccion-volumen-I.json`, sin incorporar automáticamente publicaciones posteriores. PDF, EPUB, índices y manifiesto en `ediciones/volumen-I/`, con criterios de edición en `ediciones/volumen-I/criterios-edicion-academica.md`. No se declara arbitraje científico externo; el volumen conserva el corte editorial histórico de 100 fichas, mientras el archivo vivo contiene 188.
-- **Cola editorial:** sin fichas pendientes tras esta publicación; sin ejecución programada. El archivo publicado y la cola deben revisarse antes de preparar el siguiente lote.
-- **Publicación solo manual cuando el titular la solicite**: investigación → contraste → monografía ≥3.000 palabras → revisión → GitHub → pruebas y compilación → comprobación HTTP de Cloudflare. El cron de publicación está eliminado de `.github/workflows/publicar.yml`, y `editorial/config.json` permanece con `paused: true`.
-- Generación autónoma: desactivada. No se ha contratado ninguna API.
+- **189 monografías en GitHub a 17-12-2026.** Última entrega externa autorizada — Palo Alto, 1846. La media milla que avanzaron los carros (CHG-A-0196). Última publicación manual — Calatañazor (1002), CHG-A-0195.
+- **Volumen I — edición de investigación histórico-documental en blanco y negro:** 92 estudios completos (88 acciones militares y 4 historia de la guerra), excluidas del libro las 8 biografías de personajes. Selección histórica congelada en `ediciones/volumen-I/seleccion-volumen-I.json`, sin incorporar automáticamente publicaciones posteriores. PDF, EPUB, índices y manifiesto en `ediciones/volumen-I/`, con criterios de edición en `ediciones/volumen-I/criterios-edicion-academica.md`. No se declara arbitraje científico externo; el volumen conserva el corte editorial histórico de 100 fichas, mientras el archivo vivo contiene 189.
+- **Cola editorial** sin fichas pendientes identificadas. Revisar la cola, el inventario y el registro antes de publicar.
+- **Programador interno de GitHub en pausa.** Sin cron en `.github/workflows/publicar.yml`. Se mantienen `paused: true`, la generación interna desactivada y el flujo manual independiente.
+- **Publicación horaria externa autorizada.** Único programador activo de BATALLAS. Un turno UTC por entrega, con investigación, contraste, revisión documental y SHA-256. Se comprueban por separado las pruebas, la compilación y el acceso público.
 - El hecho de tener estos archivos no acredita que Cloudflare esté conectado o desplegado. Consultar el panel del alojamiento y el historial de Actions.
 
 ## Compilar y comprobar
@@ -35,13 +35,13 @@ El proyecto existente es un Cloudflare Worker con recursos estáticos (`wrangler
 5. **Publicar:** solo por orden expresa del titular. Crear y revisar la ficha o seleccionar una previamente aprobada, moverla a `content/entries` por el procedimiento editorial, actualizar inventario y acta y comprobar Actions. **No existe cron activo**. El workflow manual de publicación tiene un modo de simulación por defecto, y el script `publish_next.py` respeta `paused: true`. No reactivar un calendario ni cambiar `paused` sin consentimiento específico.
 6. **Modificar:** editar el JSON con el lápiz. Para una revisión sustancial de un piloto, conservar ID y slug. En artículos aprobados, volver a revisar el contenido y registrar su aprobación; el procedimiento de actualización de publicados todavía exige edición técnica. No crear otro artículo del mismo tema.
 7. **Retirar:** cambiar `status` a `retirado` en la ficha publicada. Conservar el registro en `editorial/inventory.json`; no reutilizar ID, slug ni topic_key. El generador elimina la página en la siguiente compilación.
-8. **Pausar:** editar `editorial/config.json` y cambiar `paused` a `true`. Reanudar con `false`. También puede deshabilitarse el workflow desde Actions.
+8. **Pausar la cola interna** (no afecta al programador externo). Para ello, editar `editorial/config.json` y cambiar `paused` a `true`. Reanudar con `false`. También puede deshabilitarse el workflow desde Actions.
 
 No incluir claves, contraseñas ni información privada: este repositorio es público. Las incidencias públicas sirven para propuestas de corrección, no para correspondencia privada.
 
 ## Controles y límites
 
-El sistema valida fichas, referencias, integridad de aprobación y enlaces internos. La automatización de cola existe solo como código desactivado, sin calendario; la opción futura queda limitada a una publicación automatizada diaria en configuración y requeriría aprobación expresa. Las acciones de compilación siguen ejecutándose automáticamente tras los commits para mantener `dist` actualizado. Una compilación fallida no acredita un despliegue.
+El sistema valida fichas, referencias, integridad de aprobación y enlaces internos. El límite diario configurado corresponde a la cola interna desactivada. El registro de entregas externas usa turnos UTC. Las acciones de compilación siguen ejecutándose automáticamente tras los commits para mantener `dist` actualizado. Una compilación fallida no acredita un despliegue.
 
 El control formal necesita un revisor responsable: una URL y una casilla no prueban la veracidad de un texto. La revisión documental asistida por IA no equivale a arbitraje académico independiente. No se promete detectar automáticamente todos los errores históricos, plagios o fuentes inventadas.
 
@@ -61,7 +61,7 @@ Un proceso separado puede investigar y generar JSON en `content/cola` siempre co
 
 ## Errores corregidos en esta revisión
 
-- La programación histórica por franjas y los intervalos de quince minutos quedan desactivados; desde la supervisión del 29-10-2026 solo se publica mediante órdenes manuales expresas.
+- La programación histórica por franjas y los intervalos de quince minutos quedan desactivados; desde la supervisión del 29-10-2026 el flujo manual sigue disponible y la publicación horaria autorizada se gestiona fuera de GitHub.
 - No existía registro de franjas ni inventario permanente: añadidos.
 - Cambiar un texto no invalidaba la aprobación: ahora se comprueba su hash.
 - La validación solo comprobaba presencia de URL: exige notas de verificación y acta explícita, sin confundirlo con comprobación histórica automática.
