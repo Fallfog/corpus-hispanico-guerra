@@ -9,3 +9,24 @@
 @media(min-width:621px){.cards-grid-two{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 [hidden]{display:none!important} .site-header nav{flex-wrap:wrap} .entry-content{min-width:0} .sources a{overflow-wrap:anywhere}
+.entry-meta a[href="#video"] { color:var(--ink); text-underline-offset:4px; }
+.entry-video { margin:0 0 42px; scroll-margin-top:135px; }
+.entry-video .section-title { margin-bottom:16px; color:var(--ink); }
+.entry-video video { display:block; width:100%; height:auto; aspect-ratio:16/9; background:var(--dark); }
+.entry-video figcaption { margin-top:12px; color:#526068; font:16px/1.5 Georgia,serif; }
+.video-frame { position:relative; }
+.video-frame button {
+  position:absolute; inset:0; width:100%; height:100%; padding:0;
+  background:transparent; color:var(--white); border:0; cursor:pointer;
+}
+.video-frame button::before {
+  content:""; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%);
+  width:clamp(54px,9vw,76px); aspect-ratio:1; border-radius:50%;
+  border:2px solid currentColor; background:rgba(15,27,34,.86);
+}
+.video-frame button::after {
+  content:""; position:absolute; left:50%; top:50%; transform:translate(-35%,-50%);
+  border:12px solid transparent; border-right:0; border-left:19px solid currentColor;
+}
+.video-frame button:is(:hover,:focus-visible) { color:#f6ce8e; }
+.video-frame button:focus-visible { outline:3px solid var(--ink); outline-offset:3px; }

@@ -2,3 +2,7 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: DENY
+/assets/video/CHG-A-0006/video.m3u8
+  Content-Type: application/vnd.apple.mpegurl
+/assets/video/CHG-A-0006/es.vtt
+  Content-Type: text/vtt; charset=utf-8
