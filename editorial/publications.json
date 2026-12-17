@@ -813,5 +813,10 @@
     "id": "CHG-A-0193",
     "at": "2026-11-18T17:54:08.390Z",
     "mode": "publicación manual extraordinaria autorizada; revisión documental y firma SHA-256"
+  },
+  "2026-12-17/extra-A-0194": {
+    "id": "CHG-A-0194",
+    "at": "2026-12-17T08:46:41.190Z",
+    "mode": "Publicación manual extraordinaria autorizada con revisión documental asistida por IA y resumen SHA-256"
   }
 }
