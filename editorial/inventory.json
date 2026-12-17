@@ -1363,5 +1363,12 @@
     "topic_key": "combate-el-cuzco-guantanamo-1898",
     "title": "El Cuzco, 1898. La lucha por el pozo de Guantánamo",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0203",
+    "slug": "flores-1591-captura-del-revenge",
+    "topic_key": "batalla-naval-flores-azores-1591",
+    "title": "Flores, 1591. La captura del Revenge en las Azores",
+    "category": "Acciones militares"
   }
 ]
