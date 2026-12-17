@@ -1335,5 +1335,12 @@
     "topic_key": "batalla-resaca-de-la-palma-1846",
     "title": "Resaca de la Palma, 1846. La lucha por el cruce del camino de Matamoros",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0199",
+    "slug": "fuentes-de-onoro-1811-pozo-bello",
+    "topic_key": "batalla-fuentes-de-onoro-1811",
+    "title": "Fuentes de Oñoro, 1811. La retirada de Pozo Bello y el combate por la iglesia",
+    "category": "Acciones militares"
   }
 ]
