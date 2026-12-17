@@ -1377,5 +1377,12 @@
     "topic_key": "batalla-cerro-gordo-veracruz-1847",
     "title": "Cerro Gordo, 1847. La lucha por el camino de Xalapa",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0205",
+    "slug": "empuries-195-ac-caton-puerta-izquierda",
+    "topic_key": "batalla-empuries-ampurias-195-ac",
+    "title": "Empúries, 195 a. C. Catón y la puerta izquierda del campamento ibero",
+    "category": "Acciones militares"
   }
 ]
