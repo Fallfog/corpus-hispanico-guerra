@@ -1342,5 +1342,12 @@
     "topic_key": "batalla-fuentes-de-onoro-1811",
     "title": "Fuentes de Oñoro, 1811. La retirada de Pozo Bello y el combate por la iglesia",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0200",
+    "slug": "san-agustin-florida-1702-barra-y-castillo",
+    "topic_key": "sitio-san-agustin-florida-1702",
+    "title": "San Agustín de la Florida, 1702. El castillo resistió y la flota quedó atrapada",
+    "category": "Acciones militares"
   }
 ]
