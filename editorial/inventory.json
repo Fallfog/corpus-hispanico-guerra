@@ -1384,5 +1384,12 @@
     "topic_key": "batalla-empuries-ampurias-195-ac",
     "title": "Empúries, 195 a. C. Catón y la puerta izquierda del campamento ibero",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0206",
+    "slug": "angamos-1879-captura-del-huascar",
+    "topic_key": "combate-naval-angamos-1879",
+    "title": "Angamos, 1879. La captura del Huáscar",
+    "category": "Acciones militares"
   }
 ]
