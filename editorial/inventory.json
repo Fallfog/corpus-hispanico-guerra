@@ -1349,5 +1349,12 @@
     "topic_key": "sitio-san-agustin-florida-1702",
     "title": "San Agustín de la Florida, 1702. El castillo resistió y la flota quedó atrapada",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0201",
+    "slug": "sucro-75-ac-sertorio-pompeyo-jucar",
+    "topic_key": "batalla-sucro-75-ac-sertorio",
+    "title": "Sucro, 75 a. C. Las dos persecuciones que decidieron la batalla del Júcar",
+    "category": "Acciones militares"
   }
 ]
