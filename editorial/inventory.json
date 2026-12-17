@@ -1321,5 +1321,12 @@
     "topic_key": "batalla-palo-alto-1846",
     "title": "Palo Alto, 1846. La media milla que avanzaron los carros",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0197",
+    "slug": "iquique-1879-tres-ataques-del-huascar",
+    "topic_key": "combate-naval-iquique-1879",
+    "title": "Iquique, 1879. Los tres ataques del Huáscar contra la Esmeralda",
+    "category": "Acciones militares"
   }
 ]
