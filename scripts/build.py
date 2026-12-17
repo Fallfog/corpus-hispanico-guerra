@@ -147,8 +147,29 @@ def article(e, by_id):
     sources=''.join(f'<li id="fuente-{s["n"]}"><span>[{s["n"]}]</span><div><a href="{esc(s["url"])}" target="_blank" rel="noopener noreferrer">{esc(s["name"])} ↗</a><small>{esc(s["kind"])}</small></div></li>' for s in e['sources'])
     related=''.join(article_card(by_id[r]) for r in e['related'] if r in by_id)
     toc=''.join(f'<a href="#seccion-{i}">{i:02d} &nbsp; {esc(s["heading"])}</a>' for i,s in enumerate(e['sections'],1))
+    video = video_link = ''
+    if e['id'] == 'CHG-A-0006':
+        base = '/assets/video/CHG-A-0006'
+        video_link = '<a href="#video">Ver reconstrucción · 3:23</a>'
+        toc = '<a href="#video">Vídeo · La batalla paso a paso</a>' + toc
+        video = f'''<figure class="entry-video" id="video">
+<div class="section-title"><span>RECONSTRUCCIÓN AUDIOVISUAL</span><span>3:23</span></div>
+<div class="video-frame">
+<video playsinline preload="none" width="1280" height="720"
+       aria-label="La batalla del cabo de San Vicente, 14 de febrero de 1797"
+       poster="{base}/portada.jpg" data-playlist="{base}/video.m3u8">
+  <track kind="subtitles" srclang="es" label="Español" src="{base}/es.vtt">
+</video>
+<button type="button" aria-label="Reproducir la reconstrucción de la batalla del cabo de San Vicente"></button>
+</div>
+<noscript><a href="{base}/video.m3u8">Abrir el vídeo en un reproductor HLS</a></noscript>
+<p role="status" hidden>El vídeo no ha podido cargarse. <a href="{base}/video.m3u8">Abrir en un reproductor compatible con HLS</a>.</p>
+<figcaption>La maniobra de Jervis, el doble abordaje y el rescate del <em>Santísima Trinidad</em>. Animación 3D con posiciones aproximadas, pinturas históricas y narración sintética en español.</figcaption>
+</figure>
+<script defer src="/assets/vendor/hls.js-1.7.5/hls.light.min.js"></script>
+<script defer src="/assets/video/reproductor.js"></script>'''
     related_section=f'<section class="container section"><div class="section-title"><span>LECTURAS RELACIONADAS</span><span>OTRAS FICHAS</span></div><div class="cards-grid">{related}</div></section>' if related else ''
-    body=f'''<article><header class="entry-header"><div class="container"><nav class="breadcrumb" aria-label="Ruta"><a href="/">Inicio</a><span>/</span><a href="/archivo/">Archivo</a><span>/</span><span>{esc(e['id'])}</span></nav><div class="eyebrow"><span class="line"></span> {esc(e['eyebrow'])}</div><h1>{esc(e['title'])}</h1><p class="entry-deck">{esc(e['summary'])}</p><div class="entry-meta"><span>{esc(e['id'])}</span><span>{esc(e['date'])}</span><span>{esc(e['period'])}</span><span>EDICIÓN PILOTO</span></div></div></header><div class="container entry-body-grid"><aside class="entry-aside"><div class="aside-title">FICHA DOCUMENTAL</div><dl>{facts}</dl><div class="aside-title on-this-page">EN ESTE ARTÍCULO</div><nav class="toc" aria-label="Contenido de la ficha">{toc}<a href="#bibliografia">Fuentes y bibliografía</a></nav></aside><div class="entry-content"><div class="entry-intro">SÍNTESIS Y ANÁLISIS HISTÓRICO</div><p class="editorial-note">{esc(e.get("review_notice", "Ficha con acta de revisión editorial registrada."))}</p><p>Publicación: {esc(e["publication_date"])} · Última revisión registrada: {esc(e["last_reviewed"])}</p>{sections}<div class="editorial-note"><strong>NOTA DE CRITERIO HISTÓRICO</strong><p>{esc(e['editorial_note'])}</p></div><section class="sources" id="bibliografia"><div class="section-title"><span>FUENTES Y BIBLIOGRAFÍA</span><span>{len(e['sources'])} REFERENCIAS</span></div><ol>{sources}</ol></section></div></div></article>{related_section}'''
+    body=f'''<article><header class="entry-header"><div class="container"><nav class="breadcrumb" aria-label="Ruta"><a href="/">Inicio</a><span>/</span><a href="/archivo/">Archivo</a><span>/</span><span>{esc(e['id'])}</span></nav><div class="eyebrow"><span class="line"></span> {esc(e['eyebrow'])}</div><h1>{esc(e['title'])}</h1><p class="entry-deck">{esc(e['summary'])}</p><div class="entry-meta"><span>{esc(e['id'])}</span><span>{esc(e['date'])}</span><span>{esc(e['period'])}</span><span>EDICIÓN PILOTO</span>{video_link}</div></div></header><div class="container entry-body-grid"><aside class="entry-aside"><div class="aside-title">FICHA DOCUMENTAL</div><dl>{facts}</dl><div class="aside-title on-this-page">EN ESTE ARTÍCULO</div><nav class="toc" aria-label="Contenido de la ficha">{toc}<a href="#bibliografia">Fuentes y bibliografía</a></nav></aside><div class="entry-content">{video}<div class="entry-intro">SÍNTESIS Y ANÁLISIS HISTÓRICO</div><p class="editorial-note">{esc(e.get("review_notice", "Ficha con acta de revisión editorial registrada."))}</p><p>Publicación: {esc(e["publication_date"])} · Última revisión registrada: {esc(e["last_reviewed"])}</p>{sections}<div class="editorial-note"><strong>NOTA DE CRITERIO HISTÓRICO</strong><p>{esc(e['editorial_note'])}</p></div><section class="sources" id="bibliografia"><div class="section-title"><span>FUENTES Y BIBLIOGRAFÍA</span><span>{len(e['sources'])} REFERENCIAS</span></div><ol>{sources}</ol></section></div></div></article>{related_section}'''
     structured={'@context':'https://schema.org','@type':'Article','headline':e['title'],'description':e['summary'],'datePublished':e['publication_date'],'dateModified':e['last_reviewed'],'inLanguage':'es','publisher':{'@type':'Organization','name':SITE_NAME}}
     if SITE_URL: structured['mainEntityOfPage']=SITE_URL+link_for(e)
     body+='<script type="application/ld+json">'+json.dumps(structured,ensure_ascii=False).replace('</','<\\/')+'</script>'
@@ -202,7 +223,7 @@ def main():
     write('metodo/index.html',method())
     thematic_pages(entries)
     write('proyecto/index.html',project())
-    write('_headers','/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n')
+    write('_headers','/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n/assets/video/CHG-A-0006/video.m3u8\n  Content-Type: application/vnd.apple.mpegurl\n/assets/video/CHG-A-0006/es.vtt\n  Content-Type: text/vtt; charset=utf-8\n')
     for e in entries: write('articulos/'+e['slug']+'/index.html',article(e,by_id))
     write('404.html',shell('Página no encontrada','<section class="container interior-hero"><div class="eyebrow">ERROR 404</div><h1>No consta en el archivo<span class="period">.</span></h1><p>La página solicitada no existe. Puedes volver al <a href="/archivo/">índice de fichas</a>.</p></section>'))
     write('robots.txt','User-agent: *\nAllow: /\n')
