@@ -30,3 +30,6 @@
 }
 .video-frame button:is(:hover,:focus-visible) { color:#f6ce8e; }
 .video-frame button:focus-visible { outline:3px solid var(--ink); outline-offset:3px; }
+
+/* Dirección del proyecto */
+.director-section{border-bottom:1px solid var(--line);padding-top:55px;padding-bottom:55px}.director-layout{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:clamp(28px,5vw,65px);align-items:start}.director-portrait{margin:0}.director-portrait img{display:block;width:100%;height:auto;border:1px solid var(--line)}.director-portrait figcaption{border-top:2px solid var(--gold);padding-top:14px;margin-top:16px}.director-portrait strong{display:block;font:400 23px/1.2 Georgia,serif;color:var(--ink)}.director-portrait figcaption span{display:block;margin-top:7px;color:#687278;font-size:12px;line-height:1.55}.director-copy h2{font:400 clamp(29px,3.8vw,46px)/1.15 Georgia,serif;letter-spacing:-.03em;margin:15px 0 24px}.director-copy p{color:#35424a;font-size:16px;line-height:1.8;margin:0 0 15px;max-width:760px}.director-copy p:last-child{margin-bottom:0}@media(max-width:620px){.director-layout{grid-template-columns:1fr;gap:28px}.director-portrait{max-width:240px}.director-section{padding-top:40px;padding-bottom:40px}}
