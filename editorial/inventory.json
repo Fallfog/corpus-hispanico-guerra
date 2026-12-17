@@ -1370,5 +1370,12 @@
     "topic_key": "batalla-naval-flores-azores-1591",
     "title": "Flores, 1591. La captura del Revenge en las Azores",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0204",
+    "slug": "cerro-gordo-1847-camino-de-xalapa",
+    "topic_key": "batalla-cerro-gordo-veracruz-1847",
+    "title": "Cerro Gordo, 1847. La lucha por el camino de Xalapa",
+    "category": "Acciones militares"
   }
 ]
