@@ -933,5 +933,10 @@
     "id": "CHG-A-0214",
     "at": "2026-12-18T09:52:40Z",
     "mode": "Publicación extraordinaria autorizada con reconstrucción audiovisual y revisión documental asistida por IA"
+  },
+  "2026-12-18/11:00Z": {
+    "id": "CHG-A-0215",
+    "at": "2026-12-18T11:05:33Z",
+    "mode": "Publicación horaria externa autorizada con revisión documental asistida por IA y SHA-256"
   }
 }
