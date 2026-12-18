@@ -1419,5 +1419,12 @@
     "topic_key": "sitio-ciudad-rodrigo-1812",
     "title": "Ciudad Rodrigo, 1812. El asalto de las dos brechas",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0208",
+    "slug": "san-luis-1780-defensa-fuerte-san-carlos",
+    "topic_key": "batalla-san-luis-luisiana-1780",
+    "title": "San Luis, 1780. La defensa del fuerte de San Carlos",
+    "category": "Acciones militares"
   }
 ]
