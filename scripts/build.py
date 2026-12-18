@@ -271,10 +271,6 @@ def main():
     if OUTPUT.exists(): shutil.rmtree(OUTPUT)
     OUTPUT.mkdir(parents=True)
     shutil.copytree(ROOT/'assets',OUTPUT/'assets')
-    # Reunir los fragmentos del vídeo de Ceriñola sin recodificación.
-    with (OUTPUT/'assets/video/CHG-A-0012/reconstruccion.mp4').open('wb') as video:
-        for part in 'abcde':
-            video.write((ROOT/'media/CHG-A-0012'/('parta'+part)).read_bytes())
     entries=read_entries()
     by_id={e['id']:e for e in entries}
     write('index.html',home(entries))
