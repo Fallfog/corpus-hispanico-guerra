@@ -1538,5 +1538,12 @@
     "topic_key": "batalla-bucaco-1810",
     "title": "Buçaco, 1810. Dos ataques franceses y el camino de la cumbre",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0225",
+    "slug": "matasnillo-1671-morgan-panama",
+    "topic_key": "batalla-matasnillo-panama-1671",
+    "title": "Matasnillo, 1671. La derrota de las milicias y el asalto de Henry Morgan a Panamá",
+    "category": "Acciones militares"
   }
 ]
