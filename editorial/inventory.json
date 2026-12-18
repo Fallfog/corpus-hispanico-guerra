@@ -1440,5 +1440,12 @@
     "topic_key": "batalla-puebla-5-mayo-1862",
     "title": "Puebla, 1862. El asalto a Guadalupe y la lucha en el llano",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0211",
+    "slug": "winchelsea-1350-abordajes-canal",
+    "topic_key": "batalla-naval-winchelsea-1350",
+    "title": "Winchelsea, 1350. Los abordajes del convoy de Flandes",
+    "category": "Acciones militares"
   }
 ]
