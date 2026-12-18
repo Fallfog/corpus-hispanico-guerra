@@ -1447,5 +1447,12 @@
     "topic_key": "batalla-naval-winchelsea-1350",
     "title": "Winchelsea, 1350. Los abordajes del convoy de Flandes",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0212",
+    "slug": "san-pascual-1846-lanceros-alta-california",
+    "topic_key": "batalla-san-pascual-california-1846",
+    "title": "San Pascual, 1846. El contraataque de los lanceros de Alta California",
+    "category": "Acciones militares"
   }
 ]
