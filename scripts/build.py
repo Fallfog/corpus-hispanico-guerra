@@ -257,10 +257,6 @@ def main():
     if OUTPUT.exists(): shutil.rmtree(OUTPUT)
     OUTPUT.mkdir(parents=True)
     shutil.copytree(ROOT/'assets',OUTPUT/'assets')
-    # Reconstruir el MP4 de Lepanto a partir de sus fragmentos originales.
-    with (OUTPUT/'assets/video/CHG-A-0001/reconstruccion.mp4').open('wb') as video:
-        for part in 'abcdefgh':
-            video.write((ROOT/'media/CHG-A-0001'/('parta'+part)).read_bytes())
     entries=read_entries()
     by_id={e['id']:e for e in entries}
     write('index.html',home(entries))
