@@ -1426,5 +1426,12 @@
     "topic_key": "batalla-san-luis-luisiana-1780",
     "title": "San Luis, 1780. La defensa del fuerte de San Carlos",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0209",
+    "slug": "nieuwpoort-1600-marea-dunas",
+    "topic_key": "batalla-nieuwpoort-1600",
+    "title": "Nieuwpoort, 1600. La marea y la batalla en las dunas",
+    "category": "Acciones militares"
   }
 ]
