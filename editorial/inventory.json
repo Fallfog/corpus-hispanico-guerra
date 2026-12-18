@@ -1496,5 +1496,12 @@
     "topic_key": "batalla-churubusco-1847",
     "title": "Churubusco, 1847. El puente, el convento y la calzada de Los Portales",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0219",
+    "slug": "gravelinas-1588-san-martin-bajos-flandes",
+    "topic_key": "batalla-naval-gravelinas-1588",
+    "title": "Gravelinas, 1588. El San Martín y los bajos de Flandes",
+    "category": "Acciones militares"
   }
 ]
