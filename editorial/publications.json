@@ -928,5 +928,10 @@
     "id": "CHG-A-0213",
     "at": "2026-12-18T09:08:10Z",
     "mode": "Publicación horaria externa autorizada con revisión documental asistida por IA y SHA-256"
+  },
+  "2026-12-18/extra-vigo-1809": {
+    "id": "CHG-A-0214",
+    "at": "2026-12-18T09:52:40Z",
+    "mode": "Publicación extraordinaria autorizada con reconstrucción audiovisual y revisión documental asistida por IA"
   }
 }

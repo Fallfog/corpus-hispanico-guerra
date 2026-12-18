@@ -1461,5 +1461,12 @@
     "topic_key": "gran-sitio-malta-1565",
     "title": "Malta, 1565. De la caída de San Telmo al socorro de Sicilia",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0214",
+    "slug": "reconquista-vigo-1809-puerta-gamboa",
+    "topic_key": "reconquista-vigo-1809",
+    "title": "La Reconquista de Vigo, 1809. El asalto a la puerta de A Gamboa",
+    "category": "Acciones militares"
   }
 ]
