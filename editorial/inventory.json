@@ -1475,5 +1475,12 @@
     "topic_key": "batalla-junin-1824",
     "title": "Junín, 1824. El contraataque de la caballería en Chacamarca",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0216",
+    "slug": "cabo-passaro-1718-avola-gaztaneta-byng",
+    "topic_key": "batalla-naval-cabo-passaro-1718",
+    "title": "Cabo Passaro, 1718. De las varadas de Avola a la rendición del San Felipe el Real",
+    "category": "Acciones militares"
   }
 ]
