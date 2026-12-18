@@ -1510,5 +1510,12 @@
     "topic_key": "batalla-jarama-1937",
     "title": "El Jarama, 1937. Los puentes, el Pingarrón y la carretera de Valencia",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0221",
+    "slug": "san-simon-1742-gully-hole-creek-bloody-marsh",
+    "topic_key": "batalla-bloody-marsh-1742",
+    "title": "San Simón, 1742. De Gully Hole Creek a la emboscada de Bloody Marsh",
+    "category": "Acciones militares"
   }
 ]
