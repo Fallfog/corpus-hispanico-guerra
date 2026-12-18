@@ -1454,5 +1454,12 @@
     "topic_key": "batalla-san-pascual-california-1846",
     "title": "San Pascual, 1846. El contraataque de los lanceros de Alta California",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0213",
+    "slug": "malta-1565-san-telmo-senglea-socorro",
+    "topic_key": "gran-sitio-malta-1565",
+    "title": "Malta, 1565. De la caída de San Telmo al socorro de Sicilia",
+    "category": "Acciones militares"
   }
 ]
