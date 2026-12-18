@@ -1489,5 +1489,12 @@
     "topic_key": "asedio-lisboa-1147",
     "title": "Lisboa, 1147. La torre de asalto y las mareas del Tajo",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0218",
+    "slug": "churubusco-1847-puente-convento-portales",
+    "topic_key": "batalla-churubusco-1847",
+    "title": "Churubusco, 1847. El puente, el convento y la calzada de Los Portales",
+    "category": "Acciones militares"
   }
 ]
