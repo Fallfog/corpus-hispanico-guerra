@@ -1517,5 +1517,12 @@
     "topic_key": "batalla-bloody-marsh-1742",
     "title": "San Simón, 1742. De Gully Hole Creek a la emboscada de Bloody Marsh",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0222",
+    "slug": "alcazarquivir-1578-batalla-tres-reyes-majazin",
+    "topic_key": "batalla-alcazarquivir-1578",
+    "title": "Alcazarquivir, 1578. Las cargas de Sebastián y la defensa del centro saadí",
+    "category": "Acciones militares"
   }
 ]
