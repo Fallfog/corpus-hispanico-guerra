@@ -1482,5 +1482,12 @@
     "topic_key": "batalla-naval-cabo-passaro-1718",
     "title": "Cabo Passaro, 1718. De las varadas de Avola a la rendición del San Felipe el Real",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0217",
+    "slug": "lisboa-1147-torre-asedio-mareas-tajo",
+    "topic_key": "asedio-lisboa-1147",
+    "title": "Lisboa, 1147. La torre de asalto y las mareas del Tajo",
+    "category": "Acciones militares"
   }
 ]
