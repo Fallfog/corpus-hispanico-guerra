@@ -893,5 +893,10 @@
     "id": "CHG-P-0011",
     "at": "2026-12-18",
     "mode": "Publicación extraordinaria de protagonista solicitada por el titular; revisión documental asistida por IA y SHA-256"
+  },
+  "2026-12-18/00:00Z": {
+    "id": "CHG-A-0207",
+    "at": "2026-12-18T00:13:14Z",
+    "mode": "Publicación horaria externa autorizada con revisión documental asistida por IA y SHA-256"
   }
 }
