@@ -210,6 +210,20 @@ def article(e, by_id):
 </div>
 <figcaption>La batalla de Lepanto en 14 fases, desde el despliegue de las escuadras hasta la retirada de Uluch Alí. Reconstrucción en 2D con textos, música y efectos sonoros, sin locución. Las posiciones son aproximadas y cada símbolo agrupa varias naves. <a href="/assets/video/CHG-A-0001/portada.png">Ampliar el plano inicial</a>.</figcaption>
 </figure>'''
+    elif e['id'] == 'CHG-A-0012':
+        video_link = '<a href="#video">Ver reconstrucción · 2:48</a>'
+        toc = '<a href="#video">Vídeo · La batalla paso a paso</a>' + toc
+        video = '''<figure class="entry-video" id="video">
+<div class="section-title"><span>RECONSTRUCCIÓN AUDIOVISUAL</span><span>2:48</span></div>
+<div class="video-frame">
+<video controls playsinline preload="none" width="1600" height="900"
+       aria-label="Reconstrucción cartográfica de la batalla de Ceriñola, 28 de abril de 1503"
+       poster="/assets/video/CHG-A-0012/portada.png" src="/assets/video/CHG-A-0012/reconstruccion.mp4">
+  <a href="/assets/video/CHG-A-0012/reconstruccion.mp4">Abrir el vídeo MP4</a>
+</video>
+</div>
+<figcaption>La batalla de Ceriñola en 14 fases, desde la preparación del foso hasta la persecución del ejército francés. Reconstrucción en 2D con textos, música y efectos sonoros, sin locución. Las posiciones y los recorridos son aproximados. La retirada fingida se presenta como hipótesis. <a href="/assets/video/CHG-A-0012/portada.png">Ampliar el plano inicial</a>.</figcaption>
+</figure>'''
     related_section=f'<section class="container section"><div class="section-title"><span>LECTURAS RELACIONADAS</span><span>OTRAS FICHAS</span></div><div class="cards-grid">{related}</div></section>' if related else ''
     body=f'''<article><header class="entry-header"><div class="container"><nav class="breadcrumb" aria-label="Ruta"><a href="/">Inicio</a><span>/</span><a href="/archivo/">Archivo</a><span>/</span><span>{esc(e['id'])}</span></nav><div class="eyebrow"><span class="line"></span> {esc(e['eyebrow'])}</div><h1>{esc(e['title'])}</h1><p class="entry-deck">{esc(e['summary'])}</p><div class="entry-meta"><span>{esc(e['id'])}</span><span>{esc(e['date'])}</span><span>{esc(e['period'])}</span><span>EDICIÓN PILOTO</span>{video_link}</div></div></header><div class="container entry-body-grid"><aside class="entry-aside"><div class="aside-title">FICHA DOCUMENTAL</div><dl>{facts}</dl><div class="aside-title on-this-page">EN ESTE ARTÍCULO</div><nav class="toc" aria-label="Contenido de la ficha">{toc}<a href="#bibliografia">Fuentes y bibliografía</a></nav></aside><div class="entry-content">{video}<div class="entry-intro">SÍNTESIS Y ANÁLISIS HISTÓRICO</div><p class="editorial-note">{esc(e.get("review_notice", "Ficha con acta de revisión editorial registrada."))}</p><p>Publicación: {esc(e["publication_date"])} · Última revisión registrada: {esc(e["last_reviewed"])}</p>{sections}<div class="editorial-note"><strong>NOTA DE CRITERIO HISTÓRICO</strong><p>{esc(e['editorial_note'])}</p></div><section class="sources" id="bibliografia"><div class="section-title"><span>FUENTES Y BIBLIOGRAFÍA</span><span>{len(e['sources'])} REFERENCIAS</span></div><ol>{sources}</ol></section></div></div></article>{related_section}'''
     structured={'@context':'https://schema.org','@type':'Article','headline':e['title'],'description':e['summary'],'datePublished':e['publication_date'],'dateModified':e['last_reviewed'],'inLanguage':'es','publisher':{'@type':'Organization','name':SITE_NAME}}
@@ -257,6 +271,10 @@ def main():
     if OUTPUT.exists(): shutil.rmtree(OUTPUT)
     OUTPUT.mkdir(parents=True)
     shutil.copytree(ROOT/'assets',OUTPUT/'assets')
+    # Reunir los fragmentos del vídeo de Ceriñola sin recodificación.
+    with (OUTPUT/'assets/video/CHG-A-0012/reconstruccion.mp4').open('wb') as video:
+        for part in 'abcde':
+            video.write((ROOT/'media/CHG-A-0012'/('parta'+part)).read_bytes())
     entries=read_entries()
     by_id={e['id']:e for e in entries}
     write('index.html',home(entries))
