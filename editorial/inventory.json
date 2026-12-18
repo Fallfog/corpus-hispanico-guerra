@@ -1433,5 +1433,12 @@
     "topic_key": "batalla-nieuwpoort-1600",
     "title": "Nieuwpoort, 1600. La marea y la batalla en las dunas",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0210",
+    "slug": "puebla-1862-guadalupe-y-el-llano",
+    "topic_key": "batalla-puebla-5-mayo-1862",
+    "title": "Puebla, 1862. El asalto a Guadalupe y la lucha en el llano",
+    "category": "Acciones militares"
   }
 ]
