@@ -1503,5 +1503,12 @@
     "topic_key": "batalla-naval-gravelinas-1588",
     "title": "Gravelinas, 1588. El San Martín y los bajos de Flandes",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0220",
+    "slug": "jarama-1937-pindoque-pingarron-carretera-valencia",
+    "topic_key": "batalla-jarama-1937",
+    "title": "El Jarama, 1937. Los puentes, el Pingarrón y la carretera de Valencia",
+    "category": "Acciones militares"
   }
 ]
