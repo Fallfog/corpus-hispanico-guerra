@@ -1531,5 +1531,12 @@
     "topic_key": "combate-naval-punta-gruesa-1879",
     "title": "Punta Gruesa, 1879. La persecución de la Covadonga y la pérdida de la Independencia",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0224",
+    "slug": "bucaco-1810-santo-antonio-sula",
+    "topic_key": "batalla-bucaco-1810",
+    "title": "Buçaco, 1810. Dos ataques franceses y el camino de la cumbre",
+    "category": "Acciones militares"
   }
 ]
