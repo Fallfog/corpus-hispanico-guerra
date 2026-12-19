@@ -1622,5 +1622,12 @@
     "topic_key": "batalla-monterrey-1846",
     "title": "Monterrey, 1846. La Tenería, el Obispado y el combate casa por casa",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0237",
+    "slug": "alkmaar-1573-puerta-frisia-torre-roja",
+    "topic_key": "sitio-alkmaar-1573",
+    "title": "Alkmaar, 1573. El asalto a la puerta de Frisia y la Torre Roja",
+    "category": "Acciones militares"
   }
 ]
