@@ -1615,5 +1615,12 @@
     "topic_key": "combate-san-diego-mauritius-1600",
     "title": "Isla de Fortuna, 1600. El abordaje del Mauritius y el naufragio del San Diego",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0236",
+    "slug": "monterrey-1846-teneria-obispado",
+    "topic_key": "batalla-monterrey-1846",
+    "title": "Monterrey, 1846. La Tenería, el Obispado y el combate casa por casa",
+    "category": "Acciones militares"
   }
 ]
