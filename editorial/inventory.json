@@ -1664,5 +1664,12 @@
     "topic_key": "batalla-lineas-elvas-1659",
     "title": "Las Líneas de Elvas, 1659. La ruptura de los Murtais y el socorro de la plaza",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0243",
+    "slug": "san-juan-1898-caldera-fortin-santiago-cuba",
+    "topic_key": "batalla-alturas-san-juan-cuba-1898",
+    "title": "Las alturas de San Juan, 1898. La Caldera y el fortín de Santiago de Cuba",
+    "category": "Acciones militares"
   }
 ]
