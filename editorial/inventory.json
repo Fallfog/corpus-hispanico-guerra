@@ -1608,5 +1608,12 @@
     "topic_key": "batalla-valverde-merida-1385",
     "title": "Valverde de Mérida, 1385. El paso del Guadiana y la caída del maestre de Santiago",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0235",
+    "slug": "san-diego-1600-isla-fortuna",
+    "topic_key": "combate-san-diego-mauritius-1600",
+    "title": "Isla de Fortuna, 1600. El abordaje del Mauritius y el naufragio del San Diego",
+    "category": "Acciones militares"
   }
 ]
