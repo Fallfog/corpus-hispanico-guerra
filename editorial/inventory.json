@@ -1566,5 +1566,12 @@
     "topic_key": "batalla-molino-del-rey-1847",
     "title": "Molino del Rey, 1847. La recuperación de los cañones y la defensa de Casa Mata",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0229",
+    "slug": "terceira-1583-bahia-de-las-mos",
+    "topic_key": "batalla-mos-terceira-1583",
+    "title": "Terceira, 1583. El desembarco en la bahía de las Mós y el camino de Angra",
+    "category": "Acciones militares"
   }
 ]
