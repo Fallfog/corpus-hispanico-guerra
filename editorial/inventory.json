@@ -1643,5 +1643,12 @@
     "topic_key": "sitio-san-felipe-menorca-1781-1782",
     "title": "Menorca, 1781-1782. El desembarco y el sitio de San Felipe de Mahón",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0240",
+    "slug": "cabo-de-palos-1938-hundimiento-baleares",
+    "topic_key": "combate-cabo-palos-1938",
+    "title": "Cabo de Palos, 1938. Los dos encuentros nocturnos y el hundimiento del Baleares",
+    "category": "Acciones militares"
   }
 ]
