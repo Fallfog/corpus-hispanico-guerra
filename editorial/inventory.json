@@ -1657,5 +1657,12 @@
     "topic_key": "batalla-chapultepec-1847",
     "title": "Chapultepec, 1847. El bosque, la rampa y la defensa del castillo",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0242",
+    "slug": "lineas-de-elvas-1659-ruptura-murtais",
+    "topic_key": "batalla-lineas-elvas-1659",
+    "title": "Las Líneas de Elvas, 1659. La ruptura de los Murtais y el socorro de la plaza",
+    "category": "Acciones militares"
   }
 ]
