@@ -1650,5 +1650,12 @@
     "topic_key": "combate-cabo-palos-1938",
     "title": "Cabo de Palos, 1938. Los dos encuentros nocturnos y el hundimiento del Baleares",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0241",
+    "slug": "chapultepec-1847-bosque-rampa-castillo",
+    "topic_key": "batalla-chapultepec-1847",
+    "title": "Chapultepec, 1847. El bosque, la rampa y la defensa del castillo",
+    "category": "Acciones militares"
   }
 ]
