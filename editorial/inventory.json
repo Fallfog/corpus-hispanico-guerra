@@ -1629,5 +1629,12 @@
     "topic_key": "sitio-alkmaar-1573",
     "title": "Alkmaar, 1573. El asalto a la puerta de Frisia y la Torre Roja",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0238",
+    "slug": "arica-1880-ciudadela-cerro-gordo-morro",
+    "topic_key": "batalla-arica-1880",
+    "title": "Arica, 1880. De la Ciudadela y Cerro Gordo a la cima del Morro",
+    "category": "Acciones militares"
   }
 ]
