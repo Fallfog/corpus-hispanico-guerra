@@ -1601,5 +1601,12 @@
     "topic_key": "asedio-lauro-sertorio-pompeyo",
     "title": "Lauro, 76 a. C. La emboscada de Sertorio y el fracaso del socorro de Pompeyo",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0234",
+    "slug": "valverde-merida-1385-vado-guadiana",
+    "topic_key": "batalla-valverde-merida-1385",
+    "title": "Valverde de Mérida, 1385. El paso del Guadiana y la caída del maestre de Santiago",
+    "category": "Acciones militares"
   }
 ]
