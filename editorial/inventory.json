@@ -1636,5 +1636,12 @@
     "topic_key": "batalla-arica-1880",
     "title": "Arica, 1880. De la Ciudadela y Cerro Gordo a la cima del Morro",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0239",
+    "slug": "menorca-1781-1782-sitio-san-felipe-mahon",
+    "topic_key": "sitio-san-felipe-menorca-1781-1782",
+    "title": "Menorca, 1781-1782. El desembarco y el sitio de San Felipe de Mahón",
+    "category": "Acciones militares"
   }
 ]
