@@ -1594,5 +1594,12 @@
     "topic_key": "batalla-darwin-goose-green-1982",
     "title": "Darwin y Pradera del Ganso, 1982. La defensa del istmo y la rendición de la guarnición",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0233",
+    "slug": "lauro-76-ac-sertorio-pompeyo-forraje",
+    "topic_key": "asedio-lauro-sertorio-pompeyo",
+    "title": "Lauro, 76 a. C. La emboscada de Sertorio y el fracaso del socorro de Pompeyo",
+    "category": "Acciones militares"
   }
 ]
