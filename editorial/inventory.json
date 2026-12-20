@@ -1755,5 +1755,12 @@
     "topic_key": "batalla-naval-tajo-lisboa-1384",
     "title": "El Tajo, 1384. La maniobra de Rui Pereira y el socorro de Lisboa",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0256",
+    "slug": "coamo-1898-puentes-retirada-aibonito",
+    "topic_key": "combate-coamo-puerto-rico-1898",
+    "title": "Coamo, 1898. Los dos puentes y la retirada hacia Aibonito",
+    "category": "Acciones militares"
   }
 ]
