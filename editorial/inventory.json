@@ -1685,5 +1685,12 @@
     "topic_key": "desembarco-pisagua-1879",
     "title": "Pisagua, 1879. El asalto a Hospicio y la marcha nocturna desde Junín",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0246",
+    "slug": "vimeiro-1808-aldea-cresta-ventosa",
+    "topic_key": "batalla-vimeiro-1808",
+    "title": "Vimeiro, 1808. La lucha por la aldea y la cresta de Ventosa",
+    "category": "Acciones militares"
   }
 ]
