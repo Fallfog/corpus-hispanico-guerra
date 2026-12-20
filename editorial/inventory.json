@@ -1748,5 +1748,12 @@
     "topic_key": "combate-zutphen-warnsveld-1586",
     "title": "Zutphen, 1586. El convoy de Farnesio y la emboscada de Warnsveld",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0255",
+    "slug": "tajo-1384-restelo-cacilhas-socorro-lisboa",
+    "topic_key": "batalla-naval-tajo-lisboa-1384",
+    "title": "El Tajo, 1384. La maniobra de Rui Pereira y el socorro de Lisboa",
+    "category": "Acciones militares"
   }
 ]
