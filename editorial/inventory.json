@@ -1727,5 +1727,12 @@
     "topic_key": "batalla-vulcanalia-caro-nobilior-153-ac",
     "title": "Caro de Segeda, 153 a. C. La emboscada de las Vulcanalia y el contraataque de la escolta romana",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0252",
+    "slug": "almaraz-1812-fuerte-napoleon-puente-barcas",
+    "topic_key": "combate-almaraz-1812",
+    "title": "Almaraz, 1812. La escalada del fuerte Napoleón y la destrucción del puente de barcas",
+    "category": "Acciones militares"
   }
 ]
