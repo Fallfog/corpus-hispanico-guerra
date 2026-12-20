@@ -1741,5 +1741,12 @@
     "topic_key": "batalla-tacna-alto-alianza-1880",
     "title": "Tacna, 1880. El contraataque de Camacho y la ruptura del frente en el Alto de la Alianza",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0254",
+    "slug": "zutphen-1586-convoy-warnsveld",
+    "topic_key": "combate-zutphen-warnsveld-1586",
+    "title": "Zutphen, 1586. El convoy de Farnesio y la emboscada de Warnsveld",
+    "category": "Acciones militares"
   }
 ]
