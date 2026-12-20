@@ -1734,5 +1734,12 @@
     "topic_key": "combate-almaraz-1812",
     "title": "Almaraz, 1812. La escalada del fuerte Napoleón y la destrucción del puente de barcas",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0253",
+    "slug": "tacna-1880-contraataque-alto-alianza",
+    "topic_key": "batalla-tacna-alto-alianza-1880",
+    "title": "Tacna, 1880. El contraataque de Camacho y la ruptura del frente en el Alto de la Alianza",
+    "category": "Acciones militares"
   }
 ]
