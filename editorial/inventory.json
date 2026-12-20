@@ -1769,5 +1769,12 @@
     "topic_key": "toma-gibraltar-1704",
     "title": "Gibraltar, 1704. El asalto al Muelle Nuevo y la capitulación de la plaza",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0258",
+    "slug": "padierna-1847-rancho-san-jeronimo",
+    "topic_key": "batalla-padierna-1847",
+    "title": "Padierna, 1847. El rancho recuperado y el paso de San Jerónimo",
+    "category": "Acciones militares"
   }
 ]
