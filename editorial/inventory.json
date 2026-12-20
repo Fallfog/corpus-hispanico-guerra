@@ -1678,5 +1678,12 @@
     "topic_key": "sitio-amberes-1584-1585",
     "title": "Amberes, 1584-1585. El puente del Escalda y la batalla del dique de Kouwenstein",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0245",
+    "slug": "pisagua-1879-desembarco-junin-hospicio",
+    "topic_key": "desembarco-pisagua-1879",
+    "title": "Pisagua, 1879. El asalto a Hospicio y la marcha nocturna desde Junín",
+    "category": "Acciones militares"
   }
 ]
