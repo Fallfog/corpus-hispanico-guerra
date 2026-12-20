@@ -1762,5 +1762,12 @@
     "topic_key": "combate-coamo-puerto-rico-1898",
     "title": "Coamo, 1898. Los dos puentes y la retirada hacia Aibonito",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0257",
+    "slug": "gibraltar-1704-asalto-muelle-nuevo",
+    "topic_key": "toma-gibraltar-1704",
+    "title": "Gibraltar, 1704. El asalto al Muelle Nuevo y la capitulación de la plaza",
+    "category": "Acciones militares"
   }
 ]
