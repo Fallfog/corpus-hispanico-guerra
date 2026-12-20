@@ -1699,5 +1699,12 @@
     "topic_key": "sitio-baton-rouge-1779",
     "title": "Baton Rouge, 1779. La batería del huerto y la entrega de Natchez",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0248",
+    "slug": "monte-longdon-1982-dos-cumbres-wireless-ridge",
+    "topic_key": "batalla-monte-longdon-1982",
+    "title": "Monte Longdon, 1982. El combate por las dos cumbres y la retirada hacia Wireless Ridge",
+    "category": "Acciones militares"
   }
 ]
