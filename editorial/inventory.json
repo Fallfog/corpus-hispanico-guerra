@@ -1720,5 +1720,12 @@
     "topic_key": "combate-cardenas-11-mayo-1898",
     "title": "Cárdenas, 1898. El fuego del Antonio López y el rescate del Winslow",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0251",
+    "slug": "caro-segeda-153-ac-emboscada-vulcanalia",
+    "topic_key": "batalla-vulcanalia-caro-nobilior-153-ac",
+    "title": "Caro de Segeda, 153 a. C. La emboscada de las Vulcanalia y el contraataque de la escolta romana",
+    "category": "Acciones militares"
   }
 ]
