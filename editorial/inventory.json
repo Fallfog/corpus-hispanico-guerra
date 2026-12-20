@@ -1692,5 +1692,12 @@
     "topic_key": "batalla-vimeiro-1808",
     "title": "Vimeiro, 1808. La lucha por la aldea y la cresta de Ventosa",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0247",
+    "slug": "baton-rouge-1779-bateria-huerto-natchez",
+    "topic_key": "sitio-baton-rouge-1779",
+    "title": "Baton Rouge, 1779. La batería del huerto y la entrega de Natchez",
+    "category": "Acciones militares"
   }
 ]
