@@ -1790,5 +1790,12 @@
     "topic_key": "batalla-tarapaca-1879",
     "title": "Tarapacá, 1879. La subida del Zepita y el combate en la quebrada",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0261",
+    "slug": "bidasoa-1813-vados-hondarribia-larrun",
+    "topic_key": "paso-bidasoa-1813",
+    "title": "El paso del Bidasoa, 1813. De los vados de Hondarribia a la cumbre de Larrun",
+    "category": "Acciones militares"
   }
 ]
