@@ -1804,5 +1804,12 @@
     "topic_key": "batalla-monte-tumbledown-1982",
     "title": "Monte Tumbledown, 1982. La defensa de Nácar y el avance de los guardias escoceses",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0263",
+    "slug": "cartagena-de-indias-1586-drake-caleta-boqueron",
+    "topic_key": "toma-cartagena-indias-1586",
+    "title": "Cartagena de Indias, 1586. El asalto de Drake por La Caleta y la resistencia del Boquerón",
+    "category": "Acciones militares"
   }
 ]
