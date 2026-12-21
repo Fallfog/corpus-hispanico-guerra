@@ -1832,5 +1832,12 @@
     "topic_key": "batalla-ravena-1512",
     "title": "Rávena, 1512. El fuego de flanco y la retirada por el dique del Ronco",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0267",
+    "slug": "cabo-santa-maria-1804-mercedes-fama",
+    "topic_key": "combate-cabo-santa-maria-1804",
+    "title": "Cabo de Santa María, 1804. La voladura de la Mercedes y la persecución de la Fama",
+    "category": "Acciones militares"
   }
 ]
