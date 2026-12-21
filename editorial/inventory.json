@@ -1825,5 +1825,12 @@
     "topic_key": "batalla-el-alamo-1836",
     "title": "El Álamo, 1836. Las cuatro columnas de Santa Anna y la ruptura del muro norte",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0266",
+    "slug": "ravena-1512-artilleria-y-dique-del-ronco",
+    "topic_key": "batalla-ravena-1512",
+    "title": "Rávena, 1512. El fuego de flanco y la retirada por el dique del Ronco",
+    "category": "Acciones militares"
   }
 ]
