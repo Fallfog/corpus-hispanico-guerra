@@ -1783,5 +1783,12 @@
     "topic_key": "batalla-naval-gibraltar-1607",
     "title": "Gibraltar, 1607. Los cinco galeones y la defensa del muelle",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0260",
+    "slug": "tarapaca-1879-alturas-y-quebrada",
+    "topic_key": "batalla-tarapaca-1879",
+    "title": "Tarapacá, 1879. La subida del Zepita y el combate en la quebrada",
+    "category": "Acciones militares"
   }
 ]
