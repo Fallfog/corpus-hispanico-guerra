@@ -1278,5 +1278,10 @@
     "id": "CHG-A-0283",
     "at": "2026-12-26T12:08:55Z",
     "mode": "Publicación horaria externa autorizada con revisión documental asistida por IA y SHA-256"
+  },
+  "2026-12-26/15:00Z": {
+    "id": "CHG-A-0284",
+    "at": "2026-12-26T15:07:42Z",
+    "mode": "Publicación horaria externa autorizada con revisión documental asistida por IA y SHA-256"
   }
 }
