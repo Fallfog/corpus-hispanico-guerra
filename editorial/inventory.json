@@ -1860,5 +1860,12 @@
     "topic_key": "batalla-coleto-encinal-perdido-1836",
     "title": "Coleto, 1836. La persecución de Urrea y el cuadro de Fannin en el Encinal del Perdido",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0271",
+    "slug": "rolica-1808-barrancos-columbeira",
+    "topic_key": "batalla-rolica-1808",
+    "title": "Roliça, 1808. El combate en los barrancos de Columbeira y la retirada de Delaborde",
+    "category": "Acciones militares"
   }
 ]
