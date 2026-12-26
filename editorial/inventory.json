@@ -1867,5 +1867,12 @@
     "topic_key": "batalla-rolica-1808",
     "title": "Roliça, 1808. El combate en los barrancos de Columbeira y la retirada de Delaborde",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0272",
+    "slug": "cadiz-1596-galeones-puntal",
+    "topic_key": "asalto-cadiz-1596",
+    "title": "Cádiz, 1596. La retirada de los galeones y el desembarco del Puntal",
+    "category": "Acciones militares"
   }
 ]
