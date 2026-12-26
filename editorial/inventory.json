@@ -1972,5 +1972,12 @@
     "topic_key": "batalla-dos-hermanas-1982",
     "title": "Dos Hermanas, 1982. El combate por las dos cumbres y la retirada hacia Tumbledown",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0287",
+    "slug": "sagunto-1811-puzol-socorro",
+    "topic_key": "batalla-sagunto-1811",
+    "title": "Sagunto, 1811. La carga de Caro y Loy y la retirada de Puzol",
+    "category": "Acciones militares"
   }
 ]
