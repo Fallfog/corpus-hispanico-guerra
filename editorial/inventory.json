@@ -2000,5 +2000,12 @@
     "topic_key": "combate-naval-arica-1880-02-27",
     "title": "Arica, 1880. El espolón del Huáscar y el disparo del Manco Cápac",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0291",
+    "slug": "fort-caroline-1565-brechas-rio-mayo",
+    "topic_key": "toma-fort-caroline-1565",
+    "title": "Fort Caroline, 1565. Las brechas del fuerte y la huida por el río de Mayo",
+    "category": "Acciones militares"
   }
 ]
