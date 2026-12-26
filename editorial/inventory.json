@@ -1930,5 +1930,12 @@
     "topic_key": "batalla-dunas-dunkerque-1658",
     "title": "Las Dunas, 1658. El asalto a la cresta y el socorro de Dunkerque",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0281",
+    "slug": "tajo-220-ac-anibal-carpetanos",
+    "topic_key": "batalla-tajo-220-ac-anibal",
+    "title": "El Tajo, 220 a. C. Los dos cruces de Aníbal y la derrota de los carpetanos",
+    "category": "Acciones militares"
   }
 ]
