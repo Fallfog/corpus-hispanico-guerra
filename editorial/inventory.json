@@ -1944,5 +1944,12 @@
     "topic_key": "combate-naval-abtao-1866",
     "title": "Abtao, 1866. La defensa del fondeadero y la maniobra de la Covadonga",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0283",
+    "slug": "algeciras-1342-1344-palmones",
+    "topic_key": "sitio-algeciras-1342-1344",
+    "title": "Algeciras, 1342–1344. Los vados del Palmones y el cierre de la bahía",
+    "category": "Acciones militares"
   }
 ]
