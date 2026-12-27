@@ -2070,5 +2070,12 @@
     "topic_key": "primera-batalla-tuyuti-1866",
     "title": "Tuyutí, 1866. Las tres sendas del potrero Piris",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0301",
+    "slug": "metauro-207-ac-iberos-asdrubal",
+    "topic_key": "batalla-metauro-207-ac",
+    "title": "El Metauro, 207 a. C. Los iberos de Asdrúbal entre dos frentes",
+    "category": "Acciones militares"
   }
 ]
