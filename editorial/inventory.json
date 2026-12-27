@@ -2084,5 +2084,12 @@
     "topic_key": "combate-naval-papudo-1865",
     "title": "Papudo, 1865. La captura de la Covadonga",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0303",
+    "slug": "toulouse-1814-freire-calvinet",
+    "topic_key": "batalla-toulouse-1814",
+    "title": "Toulouse, 1814. Freire y el camino hundido de Calvinet",
+    "category": "Acciones militares"
   }
 ]
