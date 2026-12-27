@@ -2168,5 +2168,12 @@
     "topic_key": "cerco-baza-1489",
     "title": "Baza, 1489. La lucha por la huerta y las guardias de la sierra",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0315",
+    "slug": "riachuelo-1865-parana-parnaiba",
+    "topic_key": "batalla-naval-riachuelo-1865",
+    "title": "Riachuelo, 1865. El giro de la Amazonas y el abordaje de la Parnaíba",
+    "category": "Acciones militares"
   }
 ]
