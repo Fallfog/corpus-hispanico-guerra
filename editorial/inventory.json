@@ -2112,5 +2112,12 @@
     "topic_key": "batalla-trancoso-1385",
     "title": "Trancoso, 1385. La cabalgada detenida en la vega de São Marcos",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0307",
+    "slug": "miraflores-1881-tapias-reductos",
+    "topic_key": "batalla-miraflores-1881",
+    "title": "Miraflores, 1881. La lucha entre las tapias y los reductos de Lima",
+    "category": "Acciones militares"
   }
 ]
