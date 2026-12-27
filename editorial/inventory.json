@@ -2098,5 +2098,12 @@
     "topic_key": "batalla-turnhout-1597",
     "title": "Turnhout, 1597. La retirada de Varax y las cargas de Tielen",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0305",
+    "slug": "san-carlos-1982-guemes-ardent",
+    "topic_key": "batalla-san-carlos-1982",
+    "title": "San Carlos, 1982. El equipo Güemes, las cuatro playas y la pérdida de la Ardent",
+    "category": "Acciones militares"
   }
 ]
