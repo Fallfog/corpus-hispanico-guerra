@@ -1428,5 +1428,10 @@
     "id": "CHG-A-0313",
     "at": "2026-12-27T20:08:59Z",
     "mode": "Publicación horaria externa autorizada con revisión documental asistida por IA y SHA-256"
+  },
+  "2026-12-27/21:00Z": {
+    "id": "CHG-A-0314",
+    "at": "2026-12-27T21:10:18Z",
+    "mode": "Publicación horaria externa autorizada con revisión documental asistida por IA y SHA-256"
   }
 }

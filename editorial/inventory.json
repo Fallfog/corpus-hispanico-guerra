@@ -2161,5 +2161,12 @@
     "topic_key": "combate-cabo-espartel-1782",
     "title": "Cabo Espartel, 1782. La carrera de Córdova para cortar la retaguardia de Howe",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0314",
+    "slug": "baza-1489-huerta-sierra-cerco",
+    "topic_key": "cerco-baza-1489",
+    "title": "Baza, 1489. La lucha por la huerta y las guardias de la sierra",
+    "category": "Acciones militares"
   }
 ]
