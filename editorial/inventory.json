@@ -2063,5 +2063,12 @@
     "topic_key": "captura-convoy-moutray-1780",
     "title": "El convoy de Moutray, 1780. Las cincuenta y cinco presas de Luis de Córdova",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0300",
+    "slug": "tuyuti-1866-estero-bellaco-potrero-piris",
+    "topic_key": "primera-batalla-tuyuti-1866",
+    "title": "Tuyutí, 1866. Las tres sendas del potrero Piris",
+    "category": "Acciones militares"
   }
 ]
