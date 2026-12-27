@@ -2119,5 +2119,12 @@
     "topic_key": "batalla-miraflores-1881",
     "title": "Miraflores, 1881. La lucha entre las tapias y los reductos de Lima",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0308",
+    "slug": "manila-1574-limahon-playa-palizada",
+    "topic_key": "batalla-manila-1574",
+    "title": "Manila, 1574. Los dos asaltos de Limahón y la palizada entre el río y el mar",
+    "category": "Acciones militares"
   }
 ]
