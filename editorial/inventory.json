@@ -2091,5 +2091,12 @@
     "topic_key": "batalla-toulouse-1814",
     "title": "Toulouse, 1814. Freire y el camino hundido de Calvinet",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0304",
+    "slug": "turnhout-1597-retirada-varax-tielen",
+    "topic_key": "batalla-turnhout-1597",
+    "title": "Turnhout, 1597. La retirada de Varax y las cargas de Tielen",
+    "category": "Acciones militares"
   }
 ]
