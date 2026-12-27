@@ -2049,5 +2049,12 @@
     "topic_key": "ataque-isla-borbon-1982",
     "title": "Isla Borbón, 1982. El ataque a la Estación Aeronaval Calderón",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0298",
+    "slug": "nivelle-1813-sare-reducto-senales",
+    "topic_key": "batalla-nivelle-1813",
+    "title": "El Nivelle, 1813. De las campanas de Sare al reducto de Señales",
+    "category": "Acciones militares"
   }
 ]
