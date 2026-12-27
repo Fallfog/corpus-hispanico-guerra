@@ -2175,5 +2175,12 @@
     "topic_key": "batalla-naval-riachuelo-1865",
     "title": "Riachuelo, 1865. El giro de la Amazonas y el abordaje de la Parnaíba",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0316",
+    "slug": "sahagun-1808-husares-paget",
+    "topic_key": "batalla-sahagun-1808",
+    "title": "Sahagún, 1808. La carga de los húsares y la persecución por dos caminos",
+    "category": "Acciones militares"
   }
 ]
