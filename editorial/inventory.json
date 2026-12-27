@@ -2028,5 +2028,12 @@
     "topic_key": "toma-breda-1590",
     "title": "Breda, 1590. La barca de turba y el asalto desde el muelle",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0295",
+    "slug": "cienfuegos-1898-tercer-cable",
+    "topic_key": "combate-cienfuegos-1898-cables",
+    "title": "Cienfuegos, 1898. El tercer cable y la retirada bajo el fuego de los Colorados",
+    "category": "Acciones militares"
   }
 ]
