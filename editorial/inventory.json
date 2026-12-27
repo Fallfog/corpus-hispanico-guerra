@@ -2077,5 +2077,12 @@
     "topic_key": "batalla-metauro-207-ac",
     "title": "El Metauro, 207 a. C. Los iberos de Asdrúbal entre dos frentes",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0302",
+    "slug": "papudo-1865-captura-covadonga",
+    "topic_key": "combate-naval-papudo-1865",
+    "title": "Papudo, 1865. La captura de la Covadonga",
+    "category": "Acciones militares"
   }
 ]
