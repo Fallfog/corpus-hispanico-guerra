@@ -2056,5 +2056,12 @@
     "topic_key": "batalla-nivelle-1813",
     "title": "El Nivelle, 1813. De las campanas de Sare al reducto de Señales",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0299",
+    "slug": "convoy-moutray-1780-cordova-cincuenta-y-cinco-presas",
+    "topic_key": "captura-convoy-moutray-1780",
+    "title": "El convoy de Moutray, 1780. Las cincuenta y cinco presas de Luis de Córdova",
+    "category": "Acciones militares"
   }
 ]
