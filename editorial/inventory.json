@@ -2266,5 +2266,12 @@
     "topic_key": "combate-san-juan-ulua-1568",
     "title": "San Juan de Ulúa, 1568. La toma de las baterías y la pérdida del Jesus of Lübeck",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0329",
+    "slug": "algeciras-1279-isla-verde",
+    "topic_key": "batalla-naval-algeciras-1279",
+    "title": "Algeciras, 1279. El ataque a Isla Verde y la ruptura del bloqueo castellano",
+    "category": "Acciones militares"
   }
 ]
