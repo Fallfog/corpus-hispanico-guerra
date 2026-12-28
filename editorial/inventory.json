@@ -2217,5 +2217,12 @@
     "topic_key": "sitio-burgos-1812",
     "title": "Burgos, 1812. Del asalto a San Miguel a las minas de San Román",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0322",
+    "slug": "dolores-1879-san-francisco-canones",
+    "topic_key": "batalla-dolores-san-francisco-1879",
+    "title": "Dolores, 1879. La lucha por los cañones de San Francisco",
+    "category": "Acciones militares"
   }
 ]
