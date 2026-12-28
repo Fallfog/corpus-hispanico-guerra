@@ -2231,5 +2231,12 @@
     "topic_key": "batalla-zama-202-ac",
     "title": "Zama, 202 a. C. Los honderos baleares en la primera línea de Aníbal",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0324",
+    "slug": "groenlo-1627-socorro-hornabeque",
+    "topic_key": "sitio-groenlo-1627",
+    "title": "Groenlo, 1627. El asalto al hornabeque y la lucha por el foso",
+    "category": "Acciones militares"
   }
 ]
