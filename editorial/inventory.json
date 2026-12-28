@@ -2259,5 +2259,12 @@
     "topic_key": "batalla-wireless-ridge-1982",
     "title": "Wireless Ridge, 1982. El avance por la cresta y el repliegue hacia Moody Brook",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0328",
+    "slug": "san-juan-ulua-1568-hawkins-lujan",
+    "topic_key": "combate-san-juan-ulua-1568",
+    "title": "San Juan de Ulúa, 1568. La toma de las baterías y la pérdida del Jesus of Lübeck",
+    "category": "Acciones militares"
   }
 ]
