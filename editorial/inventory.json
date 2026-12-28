@@ -2294,5 +2294,12 @@
     "topic_key": "combate-aldea-mobila-1781",
     "title": "La Aldea de Mobila, 1781. La estacada de Ramón de Castro y el combate de la playa",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0333",
+    "slug": "garcihernandez-1812-la-serna",
+    "topic_key": "combate-garcihernandez-1812",
+    "title": "Garcihernández, 1812. Los dragones de Bock en la cuesta de La Serna",
+    "category": "Acciones militares"
   }
 ]
