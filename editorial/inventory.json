@@ -2329,5 +2329,12 @@
     "topic_key": "batalla-huamachuco-1883",
     "title": "Huamachuco, 1883. Las dos retiradas al pie del cerro Sazón",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0338",
+    "slug": "malta-1283-galeras-lauria",
+    "topic_key": "batalla-naval-malta-1283",
+    "title": "Malta, 1283. Las galeras de Lauria ante el castillo del puerto",
+    "category": "Acciones militares"
   }
 ]
