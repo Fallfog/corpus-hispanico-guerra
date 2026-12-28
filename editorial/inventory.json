@@ -2203,5 +2203,12 @@
     "topic_key": "ataque-arkansas-post-1783",
     "title": "Arkansas, 1783. La salida del fuerte Carlos III y la persecución de Angaska",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0320",
+    "slug": "fitzroy-1982-bahia-agradable",
+    "topic_key": "ataque-fitzroy-1982",
+    "title": "Fitzroy, 1982. El ataque a los transportes de bahía Agradable",
+    "category": "Acciones militares"
   }
 ]
