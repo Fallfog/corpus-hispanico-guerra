@@ -2273,5 +2273,12 @@
     "topic_key": "batalla-naval-algeciras-1279",
     "title": "Algeciras, 1279. El ataque a Isla Verde y la ruptura del bloqueo castellano",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0330",
+    "slug": "taos-1847-san-jeronimo",
+    "topic_key": "batalla-taos-pueblo-1847",
+    "title": "Taos, 1847. La brecha de San Jerónimo y la retirada hacia la montaña",
+    "category": "Acciones militares"
   }
 ]
