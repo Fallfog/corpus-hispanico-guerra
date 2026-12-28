@@ -2245,5 +2245,12 @@
     "topic_key": "batalla-san-juan-chorrillos-1881",
     "title": "San Juan y Chorrillos, 1881. La ruptura de los pasos y la defensa del Morro Solar",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0326",
+    "slug": "zaragoza-1710-caballeria-torrero",
+    "topic_key": "batalla-zaragoza-1710",
+    "title": "Zaragoza, 1710. Las dos cargas de los dragones al pie de Torrero",
+    "category": "Acciones militares"
   }
 ]
