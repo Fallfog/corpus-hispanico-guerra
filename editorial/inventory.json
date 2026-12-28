@@ -2315,5 +2315,12 @@
     "topic_key": "batalla-rancho-dominguez-1846",
     "title": "Rancho Domínguez, 1846. El cañón de Carrillo en el camino de Los Ángeles",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0336",
+    "slug": "cadiz-1625-puntal-zuazo",
+    "topic_key": "ataque-cadiz-1625",
+    "title": "Cádiz, 1625. La rendición del Puntal y el camino de Zuazo",
+    "category": "Acciones militares"
   }
 ]
