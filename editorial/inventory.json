@@ -2210,5 +2210,12 @@
     "topic_key": "ataque-fitzroy-1982",
     "title": "Fitzroy, 1982. El ataque a los transportes de bahía Agradable",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0321",
+    "slug": "burgos-1812-san-miguel-san-roman",
+    "topic_key": "sitio-burgos-1812",
+    "title": "Burgos, 1812. Del asalto a San Miguel a las minas de San Román",
+    "category": "Acciones militares"
   }
 ]
