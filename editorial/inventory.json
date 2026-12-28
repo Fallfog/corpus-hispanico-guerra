@@ -2336,5 +2336,12 @@
     "topic_key": "batalla-naval-malta-1283",
     "title": "Malta, 1283. Las galeras de Lauria ante el castillo del puerto",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0339",
+    "slug": "refugio-1836-iglesia-rio",
+    "topic_key": "batalla-refugio-1836",
+    "title": "Refugio, 1836. El asalto a la iglesia y la lucha junto al río Mission",
+    "category": "Acciones militares"
   }
 ]
