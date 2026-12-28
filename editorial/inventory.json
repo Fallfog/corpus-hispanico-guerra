@@ -2182,5 +2182,12 @@
     "topic_key": "batalla-sahagun-1808",
     "title": "Sahagún, 1808. La carga de los húsares y la persecución por dos caminos",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0317",
+    "slug": "gonzales-1835-guadalupe-dos-canones",
+    "topic_key": "batalla-gonzales-1835",
+    "title": "Gonzales, 1835. El paso del Guadalupe y los dos cañones de la batalla",
+    "category": "Acciones militares"
   }
 ]
