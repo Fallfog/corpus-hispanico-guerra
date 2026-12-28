@@ -2224,5 +2224,12 @@
     "topic_key": "batalla-dolores-san-francisco-1879",
     "title": "Dolores, 1879. La lucha por los cañones de San Francisco",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0323",
+    "slug": "zama-202-ac-honderos-baleares",
+    "topic_key": "batalla-zama-202-ac",
+    "title": "Zama, 202 a. C. Los honderos baleares en la primera línea de Aníbal",
+    "category": "Acciones militares"
   }
 ]
