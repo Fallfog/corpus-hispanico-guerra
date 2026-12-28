@@ -2280,5 +2280,12 @@
     "topic_key": "batalla-taos-pueblo-1847",
     "title": "Taos, 1847. La brecha de San Jerónimo y la retirada hacia la montaña",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0331",
+    "slug": "zuiderzee-1573-captura-bossu",
+    "topic_key": "batalla-zuiderzee-1573",
+    "title": "El Zuiderzee, 1573. El abordaje de la Inquisitie y la captura de Bossu",
+    "category": "Acciones militares"
   }
 ]
