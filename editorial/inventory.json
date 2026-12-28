@@ -2287,5 +2287,12 @@
     "topic_key": "batalla-zuiderzee-1573",
     "title": "El Zuiderzee, 1573. El abordaje de la Inquisitie y la captura de Bossu",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0332",
+    "slug": "aldea-mobila-1781-estacada",
+    "topic_key": "combate-aldea-mobila-1781",
+    "title": "La Aldea de Mobila, 1781. La estacada de Ramón de Castro y el combate de la playa",
+    "category": "Acciones militares"
   }
 ]
