@@ -2322,5 +2322,12 @@
     "topic_key": "ataque-cadiz-1625",
     "title": "Cádiz, 1625. La rendición del Puntal y el camino de Zuazo",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0337",
+    "slug": "huamachuco-1883-cerro-sazon",
+    "topic_key": "batalla-huamachuco-1883",
+    "title": "Huamachuco, 1883. Las dos retiradas al pie del cerro Sazón",
+    "category": "Acciones militares"
   }
 ]
