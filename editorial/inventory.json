@@ -2399,5 +2399,12 @@
     "topic_key": "batalla-los-angeles-moquegua-1880",
     "title": "Los Ángeles, 1880. La subida por Guaneros y el camino de Torata",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0348",
+    "slug": "benavente-1808-vado-esla",
+    "topic_key": "combate-benavente-esla-1808",
+    "title": "Benavente, 1808. El vado del Esla y la carga del 10.º de húsares",
+    "category": "Acciones militares"
   }
 ]
