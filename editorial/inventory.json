@@ -2413,5 +2413,12 @@
     "topic_key": "batalla-roatan-1782",
     "title": "Roatán, 1782. Los cañones de Fuerte Jorge y la toma de Puerto Real",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0350",
+    "slug": "ameixial-1663-alturas-canal",
+    "topic_key": "batalla-ameixial-estremoz-1663",
+    "title": "Ameixial, 1663. Las alturas de Estremoz y la retirada por el Canal",
+    "category": "Acciones militares"
   }
 ]
