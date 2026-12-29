@@ -2350,5 +2350,12 @@
     "topic_key": "batalla-ponte-sampaio-1809",
     "title": "Ponte Sampaio, 1809. La bajamar del Verdugo y el paso de Caldelas",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0341",
+    "slug": "san-juan-1595-drake-fragatas",
+    "topic_key": "ataque-san-juan-puerto-rico-1595",
+    "title": "San Juan de Puerto Rico, 1595. La luz de la Magdalena y las lanchas de Drake",
+    "category": "Acciones militares"
   }
 ]
