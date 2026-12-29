@@ -2343,5 +2343,12 @@
     "topic_key": "batalla-refugio-1836",
     "title": "Refugio, 1836. El asalto a la iglesia y la lucha junto al río Mission",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0340",
+    "slug": "ponte-sampaio-1809-verdugo-caldelas",
+    "topic_key": "batalla-ponte-sampaio-1809",
+    "title": "Ponte Sampaio, 1809. La bajamar del Verdugo y el paso de Caldelas",
+    "category": "Acciones militares"
   }
 ]
