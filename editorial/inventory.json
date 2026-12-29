@@ -2357,5 +2357,12 @@
     "topic_key": "ataque-san-juan-puerto-rico-1595",
     "title": "San Juan de Puerto Rico, 1595. La luz de la Magdalena y las lanchas de Drake",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0342",
+    "slug": "boqueron-1932-agua-yujra",
+    "topic_key": "batalla-boqueron-chaco-1932",
+    "title": "Boquerón, 1932. El agua, las trincheras y el camino de Yujra",
+    "category": "Acciones militares"
   }
 ]
