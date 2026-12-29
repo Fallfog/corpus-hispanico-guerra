@@ -2364,5 +2364,12 @@
     "topic_key": "batalla-boqueron-chaco-1932",
     "title": "Boquerón, 1932. El agua, las trincheras y el camino de Yujra",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0343",
+    "slug": "maastricht-1632-brecha-puente-mosa",
+    "topic_key": "sitio-maastricht-1632",
+    "title": "Maastricht, 1632. La brecha, el puente del Mosa y la decisión de los vecinos",
+    "category": "Acciones militares"
   }
 ]
