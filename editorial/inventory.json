@@ -2406,5 +2406,12 @@
     "topic_key": "combate-benavente-esla-1808",
     "title": "Benavente, 1808. El vado del Esla y la carga del 10.º de húsares",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0349",
+    "slug": "roatan-1782-fuerte-jorge-puerto-real",
+    "topic_key": "batalla-roatan-1782",
+    "title": "Roatán, 1782. Los cañones de Fuerte Jorge y la toma de Puerto Real",
+    "category": "Acciones militares"
   }
 ]
