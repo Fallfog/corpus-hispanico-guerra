@@ -2378,5 +2378,12 @@
     "topic_key": "batalla-la-mesa-los-angeles-1847",
     "title": "La Mesa, 1847. Los cañones de la Cañada de los Alisos y la marcha sobre Los Ángeles",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0345",
+    "slug": "algeciras-1801-real-carlos-san-hermenegildo",
+    "topic_key": "segundo-combate-algeciras-1801",
+    "title": "Algeciras, 1801. La noche del Real Carlos y el San Hermenegildo",
+    "category": "Acciones militares"
   }
 ]
