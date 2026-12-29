@@ -2455,5 +2455,12 @@
     "topic_key": "batalla-heiligerlee-1568",
     "title": "Heiligerlee, 1568. Las picas en la turbera y la retirada del tercio de Cerdeña",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0356",
+    "slug": "salta-1813-chachapoyas-san-bernardo",
+    "topic_key": "batalla-salta-1813",
+    "title": "Salta, 1813. El paso de Chachapoyas y la resistencia del cerro San Bernardo",
+    "category": "Acciones militares"
   }
 ]
