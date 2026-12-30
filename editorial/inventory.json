@@ -2532,5 +2532,12 @@
     "topic_key": "sitio-gerona-1809",
     "title": "Gerona, 1809. El tercer sitio, la resistencia urbana y la capitulación",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0367",
+    "slug": "piribebuy-1869-capital-martir-asalto-aliado",
+    "topic_key": "batalla-piribebuy-1869",
+    "title": "Piribebuy, 1869. La capital mártir y el asalto de la Campaña de las Cordilleras",
+    "category": "Acciones militares"
   }
 ]
