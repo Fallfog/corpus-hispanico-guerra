@@ -2518,5 +2518,12 @@
     "topic_key": "batalla-ayohuma-1813",
     "title": "Ayohuma, 1813. La derrota que cerró la segunda campaña del Alto Perú",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0365",
+    "slug": "sipe-sipe-1815-viluma-derrota-rondeau",
+    "topic_key": "batalla-sipe-sipe-1815",
+    "title": "Sipe Sipe, 1815. Viluma y la derrota que cerró la ofensiva del Alto Perú",
+    "category": "Acciones militares"
   }
 ]
