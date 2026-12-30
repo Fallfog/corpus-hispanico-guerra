@@ -2490,5 +2490,12 @@
     "topic_key": "batalla-tucuman-1812",
     "title": "Tucumán, 1812. El Campo de las Carreras y la decisión de Belgrano",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0361",
+    "slug": "las-piedras-1811-artigas-cerco-montevideo",
+    "topic_key": "batalla-las-piedras-1811",
+    "title": "Las Piedras, 1811. Artigas y el cerco que abrió el sitio de Montevideo",
+    "category": "Acciones militares"
   }
 ]
