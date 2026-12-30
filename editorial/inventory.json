@@ -2546,5 +2546,12 @@
     "topic_key": "batalla-naval-reimerswaal-1574",
     "title": "Reimerswaal, 1574. La salida de Bergen op Zoom y el socorro que no llegó a Middelburg",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0369",
+    "slug": "asomante-1898-artilleria-aibonito",
+    "topic_key": "combate-asomante-aibonito-1898",
+    "title": "Asomante, 1898. El duelo de artillería en la subida a Aibonito",
+    "category": "Acciones militares"
   }
 ]
