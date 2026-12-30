@@ -2511,5 +2511,12 @@
     "topic_key": "batalla-vilcapugio-1813",
     "title": "Vilcapugio, 1813. La victoria parcial y el contraste de Belgrano",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0364",
+    "slug": "ayohuma-1813-derrota-final-alto-peru",
+    "topic_key": "batalla-ayohuma-1813",
+    "title": "Ayohuma, 1813. La derrota que cerró la segunda campaña del Alto Perú",
+    "category": "Acciones militares"
   }
 ]
