@@ -2476,5 +2476,12 @@
     "topic_key": "batalla-suipacha-1810",
     "title": "Suipacha, 1810. La retirada aparente y la victoria que abrió el Alto Perú",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0359",
+    "slug": "cotagaita-1810-fortificaciones-rio-retirada",
+    "topic_key": "batalla-cotagaita-1810",
+    "title": "Cotagaita, 1810. Las fortificaciones del río y la retirada del primer Ejército Auxiliar",
+    "category": "Acciones militares"
   }
 ]
