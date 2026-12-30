@@ -2560,5 +2560,12 @@
     "topic_key": "batalla-naval-cabo-sicie-tolon-1744",
     "title": "Cabo Sicié, 1744. La defensa del Real Felipe y la pérdida del Poder",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0371",
+    "slug": "agua-dulce-1836-urrea-caballada-grant",
+    "topic_key": "batalla-agua-dulce-1836",
+    "title": "Agua Dulce, 1836. La emboscada de Urrea y la caballada de Grant",
+    "category": "Acciones militares"
   }
 ]
