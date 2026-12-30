@@ -2504,5 +2504,12 @@
     "topic_key": "batalla-sarandi-1825",
     "title": "Sarandí, 1825. La caballería de Lavalleja y la ruptura del ejército imperial",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0363",
+    "slug": "vilcapugio-1813-ala-derecha-contraste-belgrano",
+    "topic_key": "batalla-vilcapugio-1813",
+    "title": "Vilcapugio, 1813. La victoria parcial y el contraste de Belgrano",
+    "category": "Acciones militares"
   }
 ]
