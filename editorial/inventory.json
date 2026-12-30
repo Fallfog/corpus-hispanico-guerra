@@ -2567,5 +2567,12 @@
     "topic_key": "batalla-agua-dulce-1836",
     "title": "Agua Dulce, 1836. La emboscada de Urrea y la caballada de Grant",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0372",
+    "slug": "cacabelos-1809-colbert-puente-cua",
+    "topic_key": "combate-cacabelos-1809",
+    "title": "Cacabelos, 1809. La carga de Colbert y la defensa del puente del Cúa",
+    "category": "Acciones militares"
   }
 ]
