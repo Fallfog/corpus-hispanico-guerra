@@ -2588,5 +2588,12 @@
     "topic_key": "batalla-santa-cruz-rosales-1848",
     "title": "Santa Cruz de Rosales, 1848. El camino a la plaza por las paredes de las casas",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0375",
+    "slug": "oporto-1809-seminario-tres-pasos-duero",
+    "topic_key": "segunda-batalla-oporto-1809",
+    "title": "Oporto, 1809. La verja del seminario y los tres pasos del Duero",
+    "category": "Acciones militares"
   }
 ]
