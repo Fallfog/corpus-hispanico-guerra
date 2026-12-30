@@ -2539,5 +2539,12 @@
     "topic_key": "batalla-piribebuy-1869",
     "title": "Piribebuy, 1869. La capital mártir y el asalto de la Campaña de las Cordilleras",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0368",
+    "slug": "reimerswaal-1574-bergen-op-zoom-socorro-middelburg",
+    "topic_key": "batalla-naval-reimerswaal-1574",
+    "title": "Reimerswaal, 1574. La salida de Bergen op Zoom y el socorro que no llegó a Middelburg",
+    "category": "Acciones militares"
   }
 ]
