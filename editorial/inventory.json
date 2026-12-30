@@ -2483,5 +2483,12 @@
     "topic_key": "batalla-cotagaita-1810",
     "title": "Cotagaita, 1810. Las fortificaciones del río y la retirada del primer Ejército Auxiliar",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0360",
+    "slug": "tucuman-1812-campo-carreras-decision-belgrano",
+    "topic_key": "batalla-tucuman-1812",
+    "title": "Tucumán, 1812. El Campo de las Carreras y la decisión de Belgrano",
+    "category": "Acciones militares"
   }
 ]
