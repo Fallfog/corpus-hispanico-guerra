@@ -2497,5 +2497,12 @@
     "topic_key": "batalla-las-piedras-1811",
     "title": "Las Piedras, 1811. Artigas y el cerco que abrió el sitio de Montevideo",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0362",
+    "slug": "sarandi-1825-caballeria-lavalleja-carga-imperial",
+    "topic_key": "batalla-sarandi-1825",
+    "title": "Sarandí, 1825. La caballería de Lavalleja y la ruptura del ejército imperial",
+    "category": "Acciones militares"
   }
 ]
