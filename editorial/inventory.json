@@ -2623,5 +2623,12 @@
     "topic_key": "batalla-zacate-grass-fight-1835",
     "title": "La batalla del Zacate, 1835. La recua de Béjar y la carga entre los mezquites",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0380",
+    "slug": "santa-cruz-tenerife-1657-galeones-egues-blake",
+    "topic_key": "ataque-santa-cruz-tenerife-1657",
+    "title": "Santa Cruz de Tenerife, 1657. Los galeones de Egüés y la entrada de Blake en la rada",
+    "category": "Acciones militares"
   }
 ]
