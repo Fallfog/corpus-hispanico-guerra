@@ -2686,5 +2686,12 @@
     "topic_key": "ataque-coventry-broadsword-1982",
     "title": "Malvinas, 1982. El ataque al Broadsword y al Coventry",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0389",
+    "slug": "medina-1813-encinal-texas",
+    "topic_key": "batalla-medina-texas-1813",
+    "title": "Medina, 1813. La persecución y el combate en el encinal de Texas",
+    "category": "Acciones militares"
   }
 ]
