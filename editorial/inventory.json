@@ -2700,5 +2700,12 @@
     "topic_key": "batalla-castelo-rodrigo-salgadela-1664",
     "title": "Castelo Rodrigo, 1664. El asalto a la brecha y la retirada por Salgadela",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0391",
+    "slug": "chipana-1879-magallanes-union",
+    "topic_key": "combate-naval-chipana-1879",
+    "title": "Chipana, 1879. La persecución de la Magallanes y los cañones de la Unión",
+    "category": "Acciones militares"
   }
 ]
