@@ -2770,5 +2770,12 @@
     "topic_key": "batalla-mier-tamaulipas-1842",
     "title": "Mier, 1842. La tronera de la esquina y el cerco de las casas de piedra",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0401",
+    "slug": "cadiz-1702-matagorda-trincheras-galeras",
+    "topic_key": "ataque-cadiz-matagorda-1702",
+    "title": "Cádiz, 1702. Las trincheras de Matagorda y el fuego de las galeras",
+    "category": "Acciones militares"
   }
 ]
