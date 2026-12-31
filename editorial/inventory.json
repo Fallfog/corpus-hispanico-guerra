@@ -2798,5 +2798,12 @@
     "topic_key": "sitio-san-jose-del-cabo-baja-california-1848",
     "title": "San José del Cabo, 1848. El cerco del agua y la marcha por San Vicente",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0405",
+    "slug": "cayo-san-jorge-1798-bajos-montego",
+    "topic_key": "batalla-cayo-san-jorge-belice-1798",
+    "title": "Cayo San Jorge, 1798. Los bajos de Montego y el ataque de las nueve embarcaciones",
+    "category": "Acciones militares"
   }
 ]
