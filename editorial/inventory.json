@@ -2693,5 +2693,12 @@
     "topic_key": "batalla-medina-texas-1813",
     "title": "Medina, 1813. La persecución y el combate en el encinal de Texas",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0390",
+    "slug": "castelo-rodrigo-1664-salgadela",
+    "topic_key": "batalla-castelo-rodrigo-salgadela-1664",
+    "title": "Castelo Rodrigo, 1664. El asalto a la brecha y la retirada por Salgadela",
+    "category": "Acciones militares"
   }
 ]
