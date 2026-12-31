@@ -2784,5 +2784,12 @@
     "topic_key": "combate-faro-fajardo-puerto-rico-1898",
     "title": "Fajardo, 1898. La señal del faro y la retirada de las Cabezas de San Juan",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0403",
+    "slug": "empel-1585-fuertes-isletas-tercios",
+    "topic_key": "batalla-empel-bommel-1585",
+    "title": "Empel, 1585. Los fuertes de las isletas y la salida de los tercios",
+    "category": "Acciones militares"
   }
 ]
