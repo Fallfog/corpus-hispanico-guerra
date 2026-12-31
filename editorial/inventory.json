@@ -2777,5 +2777,12 @@
     "topic_key": "ataque-cadiz-matagorda-1702",
     "title": "Cádiz, 1702. Las trincheras de Matagorda y el fuego de las galeras",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0402",
+    "slug": "fajardo-1898-senal-faro-cabezas-san-juan",
+    "topic_key": "combate-faro-fajardo-puerto-rico-1898",
+    "title": "Fajardo, 1898. La señal del faro y la retirada de las Cabezas de San Juan",
+    "category": "Acciones militares"
   }
 ]
