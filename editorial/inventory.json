@@ -2679,5 +2679,12 @@
     "topic_key": "conquista-ceuta-1415",
     "title": "Ceuta, 1415. De la playa de San Amaro a la torre de Fez",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0388",
+    "slug": "malvinas-1982-broadsword-coventry",
+    "topic_key": "ataque-coventry-broadsword-1982",
+    "title": "Malvinas, 1982. El ataque al Broadsword y al Coventry",
+    "category": "Acciones militares"
   }
 ]
