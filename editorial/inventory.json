@@ -2791,5 +2791,12 @@
     "topic_key": "batalla-empel-bommel-1585",
     "title": "Empel, 1585. Los fuertes de las isletas y la salida de los tercios",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0404",
+    "slug": "san-jose-del-cabo-1848-cerco-san-vicente",
+    "topic_key": "sitio-san-jose-del-cabo-baja-california-1848",
+    "title": "San José del Cabo, 1848. El cerco del agua y la marcha por San Vicente",
+    "category": "Acciones militares"
   }
 ]
