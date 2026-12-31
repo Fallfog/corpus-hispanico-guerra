@@ -2658,5 +2658,12 @@
     "topic_key": "combate-hormigueros-silva-1898",
     "title": "Hormigueros, 1898. El puente de Silva y el camino de Mayagüez",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0385",
+    "slug": "francavilla-sicilia-1719-puente-capuchinos",
+    "topic_key": "batalla-francavilla-sicilia-1719",
+    "title": "Francavilla de Sicilia, 1719. El monte de San Juan y el puente de los capuchinos",
+    "category": "Acciones militares"
   }
 ]
