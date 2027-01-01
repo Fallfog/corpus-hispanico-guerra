@@ -2903,5 +2903,12 @@
     "topic_key": "batalla-lipantitlan-nueces-1835",
     "title": "Lipantitlán, 1835. El combate en las dos orillas del Nueces",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0420",
+    "slug": "esclusa-1587-puentes-zwin",
+    "topic_key": "sitio-sluis-esclusa-1587",
+    "title": "La Esclusa, 1587. Los puentes de Farnesio y el socorro que no entró en Sluis",
+    "category": "Acciones militares"
   }
 ]
