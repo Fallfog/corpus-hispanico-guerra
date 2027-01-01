@@ -2945,5 +2945,12 @@
     "topic_key": "combate-naval-nipe-1898",
     "title": "Nipe, 1898. El paso de punta Roma y el hundimiento del Jorge Juan",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0426",
+    "slug": "cardedeu-1808-llinars-ibarrola-camino-real",
+    "topic_key": "batalla-cardedeu-llinars-1808",
+    "title": "Cardedeu, 1808. La carga de Ibarrola y la ruptura del camino real",
+    "category": "Acciones militares"
   }
 ]
