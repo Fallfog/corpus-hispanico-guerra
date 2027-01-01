@@ -2896,5 +2896,12 @@
     "topic_key": "batalla-himera-480-ac",
     "title": "Hímera, 480 a. C. Los iberos de Amílcar y el incendio de la flota",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0419",
+    "slug": "lipantitlan-1835-dos-orillas-nueces",
+    "topic_key": "batalla-lipantitlan-nueces-1835",
+    "title": "Lipantitlán, 1835. El combate en las dos orillas del Nueces",
+    "category": "Acciones militares"
   }
 ]
