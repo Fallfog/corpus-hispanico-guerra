@@ -2924,5 +2924,12 @@
     "topic_key": "batalla-velletri-1744",
     "title": "Velletri, 1744. La puerta sur y la huida de Carlos de Borbón",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0423",
+    "slug": "puebla-1847-san-jose-casa-roja",
+    "topic_key": "sitio-puebla-san-jose-1847",
+    "title": "Puebla, 1847. El cerco de San José y la salida de la casa roja",
+    "category": "Acciones militares"
   }
 ]
