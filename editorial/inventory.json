@@ -2882,5 +2882,12 @@
     "topic_key": "segunda-batalla-nanawa-1933",
     "title": "Segunda batalla de Nanawa, 1933. La lucha por el cruce de las trincheras",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0417",
+    "slug": "almeida-1810-baterias-sao-pedro",
+    "topic_key": "sitio-almeida-1810",
+    "title": "Almeida, 1810. Las once baterías de São Pedro y la última noche de la guarnición",
+    "category": "Acciones militares"
   }
 ]
