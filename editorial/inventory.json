@@ -2847,5 +2847,12 @@
     "topic_key": "ataque-hms-sheffield-1982",
     "title": "Malvinas, 1982. El ataque al Sheffield y los seis días hasta el naufragio",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0412",
+    "slug": "huamantla-1847-canones-plaza-lanceros",
+    "topic_key": "batalla-huamantla-1847",
+    "title": "Huamantla, 1847. Los cañones de la plaza y el regreso de los lanceros",
+    "category": "Acciones militares"
   }
 ]
