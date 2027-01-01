@@ -2966,5 +2966,12 @@
     "topic_key": "ataque-hms-glamorgan-1982",
     "title": "Malvinas, 1982. El ataque al HMS Glamorgan y la lucha por salvar el destructor",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0429",
+    "slug": "almeria-1147-combate-playa-asedio",
+    "topic_key": "asedio-almeria-1147",
+    "title": "Almería, 1147. El combate por la playa y el asalto a la ciudad",
+    "category": "Acciones militares"
   }
 ]
