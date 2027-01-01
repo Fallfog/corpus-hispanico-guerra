@@ -1993,5 +1993,10 @@
     "id": "CHG-A-0426",
     "at": "2027-01-01T19:11:57Z",
     "mode": "Publicación horaria externa autorizada con revisión documental asistida por IA y SHA-256"
+  },
+  "2027-01-01/20:00Z": {
+    "id": "CHG-A-0427",
+    "at": "2027-01-01T20:09:39Z",
+    "mode": "Publicación horaria externa autorizada con revisión documental asistida por IA y SHA-256"
   }
 }
