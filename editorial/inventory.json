@@ -2973,5 +2973,12 @@
     "topic_key": "asedio-almeria-1147",
     "title": "Almería, 1147. El combate por la playa y el asalto a la ciudad",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0430",
+    "slug": "columbus-1916-incursion-villista-ferrocarril",
+    "topic_key": "ataque-columbus-1916",
+    "title": "Columbus, 1916. La incursión villista y la lucha por la vía del ferrocarril",
+    "category": "Acciones militares"
   }
 ]
