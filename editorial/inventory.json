@@ -2861,5 +2861,12 @@
     "topic_key": "batalla-macao-1622",
     "title": "Macao, 1622. La trinchera de Cacilhas y la retirada hacia las lanchas",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0414",
+    "slug": "ucles-1809-portillo-recua-carrascosa",
+    "topic_key": "batalla-ucles-1809-01-13",
+    "title": "Uclés, 1809. El portillo de la Recua y el cierre del camino a Carrascosa",
+    "category": "Acciones militares"
   }
 ]
