@@ -2826,5 +2826,12 @@
     "topic_key": "combate-naval-caldera-1891",
     "title": "Caldera, 1891. Los cinco lanzamientos contra el Blanco Encalada",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0409",
+    "slug": "cuerno-verde-1779-zanja-anza",
+    "topic_key": "batalla-cuerno-verde-colorado-1779",
+    "title": "Cuerno Verde, 1779. La zanja que frenó a los jinetes de Anza",
+    "category": "Acciones militares"
   }
 ]
