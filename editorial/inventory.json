@@ -2868,5 +2868,12 @@
     "topic_key": "batalla-ucles-1809-01-13",
     "title": "Uclés, 1809. El portillo de la Recua y el cierre del camino a Carrascosa",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0415",
+    "slug": "puerto-cabello-1743-punta-brava",
+    "topic_key": "ataque-puerto-cabello-1743",
+    "title": "Puerto Cabello, 1743. El desembarco de Punta Brava y el cierre del canal",
+    "category": "Acciones militares"
   }
 ]
