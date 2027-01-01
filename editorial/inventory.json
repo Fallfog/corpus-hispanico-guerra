@@ -2931,5 +2931,12 @@
     "topic_key": "sitio-puebla-san-jose-1847",
     "title": "Puebla, 1847. El cerco de San José y la salida de la casa roja",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0424",
+    "slug": "el-batan-1599-las-palmas-lentiscal",
+    "topic_key": "batalla-batan-gran-canaria-1599",
+    "title": "El Batán, 1599. De la playa de Las Palmas a la emboscada del Lentiscal",
+    "category": "Acciones militares"
   }
 ]
