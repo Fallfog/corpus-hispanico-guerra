@@ -2875,5 +2875,12 @@
     "topic_key": "ataque-puerto-cabello-1743",
     "title": "Puerto Cabello, 1743. El desembarco de Punta Brava y el cierre del canal",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0416",
+    "slug": "segunda-batalla-nanawa-1933",
+    "topic_key": "segunda-batalla-nanawa-1933",
+    "title": "Segunda batalla de Nanawa, 1933. La lucha por el cruce de las trincheras",
+    "category": "Acciones militares"
   }
 ]
