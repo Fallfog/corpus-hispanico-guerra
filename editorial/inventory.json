@@ -2994,5 +2994,12 @@
     "topic_key": "combate-naval-casma-1839",
     "title": "Casma, 1839. El abordaje frustrado de la Confederación y la pérdida del Arequipeño",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0433",
+    "slug": "astapa-206-ac-salida-lucio-marcio",
+    "topic_key": "asedio-astapa-206-ac",
+    "title": "Astapa, 206 a. C. La salida contra Lucio Marcio y el cerco en campo abierto",
+    "category": "Acciones militares"
   }
 ]
