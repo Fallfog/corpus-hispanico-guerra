@@ -2980,5 +2980,12 @@
     "topic_key": "ataque-columbus-1916",
     "title": "Columbus, 1916. La incursión villista y la lucha por la vía del ferrocarril",
     "category": "Acciones militares"
+  },
+  {
+    "id": "CHG-A-0431",
+    "slug": "groninga-1594-asalto-revellin-oosterpoort",
+    "topic_key": "sitio-groningen-1594",
+    "title": "Groninga, 1594. Las salidas de la Herepoort y el asalto al revellín de la Oosterpoort",
+    "category": "Acciones militares"
   }
 ]
